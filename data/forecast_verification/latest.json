@@ -1,10 +1,10 @@
 {
   "archive_partition_count": 25,
-  "forecast_observation_hour_pairs": 2331,
+  "forecast_observation_hour_pairs": 2366,
   "forecast_valid_hours_with_vintages": 3228,
-  "forecast_vintages_considered": 44994,
-  "forecast_vintages_with_any_comparable_variable": 35437,
-  "generated_at_utc": "2026-11-29T00:54:01.678652+00:00",
+  "forecast_vintages_considered": 45300,
+  "forecast_vintages_with_any_comparable_variable": 35782,
+  "generated_at_utc": "2026-11-29T12:45:49.423639+00:00",
   "limitations": [
     "Only exact same-region and same-valid-hour pairs are compared; no nearest-time substitution or interpolation.",
     "All archived forecast vintages are retained for lead-time analysis, but repeated vintages for the same region and valid hour count as one independent valid-hour unit for the exploratory sample threshold.",
@@ -14,129 +14,129 @@
     "Variables with fewer than the minimum number of unique region/valid-hour pairs are marked insufficient_sample; forecast-vintage pair counts are reported separately.",
     "Unique region/valid-hour pairs remove repeated forecast vintages but are not guaranteed statistically independent across neighboring regions or serially correlated hours."
   ],
-  "matched_variable_pairs": 168067,
+  "matched_variable_pairs": 169859,
   "method": "exact_region_and_valid_hour_join_latest_observation_revision_all_archived_forecast_vintages",
   "minimum_unique_region_valid_hours_for_exploratory_metrics": 5,
-  "observation_valid_hours_available": 2615,
+  "observation_valid_hours_available": 2650,
   "schema_version": "1.0.0",
   "status": "exploratory_metrics_available",
   "variables": {
     "current_direction_deg": {
-      "forecast_vintage_pair_count": 15316,
+      "forecast_vintage_pair_count": 15454,
       "lead_bands": {
         "0-6h": {
-          "forecast_vintage_pair_count": 2021,
-          "mae": 102.8941,
+          "forecast_vintage_pair_count": 2033,
+          "mae": 102.8377,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 728
+          "unique_region_valid_hours": 740
         },
         "12-24h": {
-          "forecast_vintage_pair_count": 4089,
-          "mae": 93.418,
+          "forecast_vintage_pair_count": 4105,
+          "mae": 93.3907,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 915
+          "unique_region_valid_hours": 929
         },
         "24-48h": {
-          "forecast_vintage_pair_count": 5320,
-          "mae": 100.6637,
+          "forecast_vintage_pair_count": 5398,
+          "mae": 100.593,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 926
+          "unique_region_valid_hours": 940
         },
         "48h+": {
-          "forecast_vintage_pair_count": 1876,
-          "mae": 99.0762,
+          "forecast_vintage_pair_count": 1898,
+          "mae": 98.9162,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 695
+          "unique_region_valid_hours": 709
         },
         "6-12h": {
-          "forecast_vintage_pair_count": 2010,
-          "mae": 101.496,
+          "forecast_vintage_pair_count": 2020,
+          "mae": 101.5104,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 719
+          "unique_region_valid_hours": 729
         }
       },
-      "mae": 98.9384,
-      "mean_bias": -12.7584,
+      "mae": 98.8892,
+      "mean_bias": -12.6676,
       "regional": {
         "hualien_north": {
-          "forecast_vintage_pair_count": 7196,
+          "forecast_vintage_pair_count": 7265,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 123.0466,
+              "forecast_vintage_pair_count": 972,
+              "mae": 122.8477,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 346
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1914,
-              "mae": 91.7926,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 430
-            },
-            "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 108.4146,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 438
-            },
-            "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 105.4068,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 329
-            },
-            "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 112.2706,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 335
-            }
-          },
-          "mae": 106.1027,
-          "mean_bias": -33.9262,
-          "rmse": 116.8644,
-          "status": "exploratory_metrics",
-          "unique_valid_hours": 474
-        },
-        "taitung_south": {
-          "forecast_vintage_pair_count": 7189,
-          "lead_bands": {
-            "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 82.3944,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 340
-            },
-            "12-24h": {
-              "forecast_vintage_pair_count": 1910,
-              "mae": 94.178,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 429
-            },
-            "24-48h": {
-              "forecast_vintage_pair_count": 2468,
-              "mae": 94.4259,
+              "forecast_vintage_pair_count": 1922,
+              "mae": 91.7586,
               "status": "exploratory_metrics",
               "unique_valid_hours": 437
             },
-            "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 91.6859,
+            "24-48h": {
+              "forecast_vintage_pair_count": 2509,
+              "mae": 108.2503,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 445
+            },
+            "48h+": {
+              "forecast_vintage_pair_count": 896,
+              "mae": 105.1685,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 960,
-              "mae": 91.8812,
+              "forecast_vintage_pair_count": 966,
+              "mae": 112.2205,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 334
+              "unique_valid_hours": 340
             }
           },
-          "mae": 92.0662,
-          "mean_bias": 8.5047,
-          "rmse": 98.9684,
+          "mae": 105.9882,
+          "mean_bias": -33.5851,
+          "rmse": 116.7237,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 473
+          "unique_valid_hours": 481
+        },
+        "taitung_south": {
+          "forecast_vintage_pair_count": 7258,
+          "lead_bands": {
+            "0-6h": {
+              "forecast_vintage_pair_count": 972,
+              "mae": 82.4774,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 346
+            },
+            "12-24h": {
+              "forecast_vintage_pair_count": 1918,
+              "mae": 94.1575,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 436
+            },
+            "24-48h": {
+              "forecast_vintage_pair_count": 2507,
+              "mae": 94.4144,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 444
+            },
+            "48h+": {
+              "forecast_vintage_pair_count": 896,
+              "mae": 91.5982,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 336
+            },
+            "6-12h": {
+              "forecast_vintage_pair_count": 965,
+              "mae": 91.9554,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 339
+            }
+          },
+          "mae": 92.0733,
+          "mean_bias": 8.3557,
+          "rmse": 98.9483,
+          "status": "exploratory_metrics",
+          "unique_valid_hours": 480
         },
         "yilan_suao": {
           "forecast_vintage_pair_count": 931,
@@ -180,127 +180,127 @@
         }
       },
       "regions_with_exploratory_metrics": 3,
-      "rmse": 108.0623,
-      "sample_count": 15316,
+      "rmse": 107.9841,
+      "sample_count": 15454,
       "status": "exploratory_metrics",
-      "unique_region_valid_hours": 1003
+      "unique_region_valid_hours": 1017
     },
     "current_speed_ms": {
-      "forecast_vintage_pair_count": 15316,
+      "forecast_vintage_pair_count": 15454,
       "lead_bands": {
         "0-6h": {
-          "forecast_vintage_pair_count": 2021,
-          "mae": 0.2749,
+          "forecast_vintage_pair_count": 2033,
+          "mae": 0.2751,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 728
+          "unique_region_valid_hours": 740
         },
         "12-24h": {
-          "forecast_vintage_pair_count": 4089,
+          "forecast_vintage_pair_count": 4105,
           "mae": 0.3207,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 915
+          "unique_region_valid_hours": 929
         },
         "24-48h": {
-          "forecast_vintage_pair_count": 5320,
-          "mae": 0.3569,
+          "forecast_vintage_pair_count": 5398,
+          "mae": 0.3565,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 926
+          "unique_region_valid_hours": 940
         },
         "48h+": {
-          "forecast_vintage_pair_count": 1876,
-          "mae": 0.3422,
+          "forecast_vintage_pair_count": 1898,
+          "mae": 0.3418,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 695
+          "unique_region_valid_hours": 709
         },
         "6-12h": {
-          "forecast_vintage_pair_count": 2010,
-          "mae": 0.3172,
+          "forecast_vintage_pair_count": 2020,
+          "mae": 0.3174,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 719
+          "unique_region_valid_hours": 729
         }
       },
-      "mae": 0.3294,
-      "mean_bias": 0.2688,
+      "mae": 0.3293,
+      "mean_bias": 0.2682,
       "regional": {
         "hualien_north": {
-          "forecast_vintage_pair_count": 7196,
+          "forecast_vintage_pair_count": 7265,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 0.3485,
+              "forecast_vintage_pair_count": 972,
+              "mae": 0.3494,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 346
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1914,
-              "mae": 0.4517,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 430
-            },
-            "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 0.4443,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 438
-            },
-            "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 0.445,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 329
-            },
-            "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 0.3922,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 335
-            }
-          },
-          "mae": 0.4265,
-          "mean_bias": 0.4264,
-          "rmse": 0.4502,
-          "status": "exploratory_metrics",
-          "unique_valid_hours": 474
-        },
-        "taitung_south": {
-          "forecast_vintage_pair_count": 7189,
-          "lead_bands": {
-            "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 0.1858,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 340
-            },
-            "12-24h": {
-              "forecast_vintage_pair_count": 1910,
-              "mae": 0.1633,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 429
-            },
-            "24-48h": {
-              "forecast_vintage_pair_count": 2468,
-              "mae": 0.2471,
+              "forecast_vintage_pair_count": 1922,
+              "mae": 0.4518,
               "status": "exploratory_metrics",
               "unique_valid_hours": 437
             },
-            "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 0.2362,
+            "24-48h": {
+              "forecast_vintage_pair_count": 2509,
+              "mae": 0.445,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 445
+            },
+            "48h+": {
+              "forecast_vintage_pair_count": 896,
+              "mae": 0.4455,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 960,
-              "mae": 0.2217,
+              "forecast_vintage_pair_count": 966,
+              "mae": 0.3927,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 334
+              "unique_valid_hours": 340
             }
           },
-          "mae": 0.2119,
-          "mean_bias": 0.0859,
-          "rmse": 0.2557,
+          "mae": 0.4271,
+          "mean_bias": 0.4269,
+          "rmse": 0.4506,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 473
+          "unique_valid_hours": 481
+        },
+        "taitung_south": {
+          "forecast_vintage_pair_count": 7258,
+          "lead_bands": {
+            "0-6h": {
+              "forecast_vintage_pair_count": 972,
+              "mae": 0.1854,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 346
+            },
+            "12-24h": {
+              "forecast_vintage_pair_count": 1918,
+              "mae": 0.1632,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 436
+            },
+            "24-48h": {
+              "forecast_vintage_pair_count": 2507,
+              "mae": 0.2459,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 444
+            },
+            "48h+": {
+              "forecast_vintage_pair_count": 896,
+              "mae": 0.235,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 336
+            },
+            "6-12h": {
+              "forecast_vintage_pair_count": 965,
+              "mae": 0.2217,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 339
+            }
+          },
+          "mae": 0.2114,
+          "mean_bias": 0.0842,
+          "rmse": 0.2554,
+          "status": "exploratory_metrics",
+          "unique_valid_hours": 480
         },
         "yilan_suao": {
           "forecast_vintage_pair_count": 931,
@@ -344,1110 +344,1110 @@
         }
       },
       "regions_with_exploratory_metrics": 3,
-      "rmse": 0.3806,
-      "sample_count": 15316,
+      "rmse": 0.3805,
+      "sample_count": 15454,
       "status": "exploratory_metrics",
-      "unique_region_valid_hours": 1003
+      "unique_region_valid_hours": 1017
     },
     "sea_surface_temperature_c": {
-      "forecast_vintage_pair_count": 22470,
+      "forecast_vintage_pair_count": 22746,
       "lead_bands": {
         "0-6h": {
-          "forecast_vintage_pair_count": 2990,
-          "mae": 1.4233,
+          "forecast_vintage_pair_count": 3014,
+          "mae": 1.4228,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1099
+          "unique_region_valid_hours": 1123
         },
         "12-24h": {
-          "forecast_vintage_pair_count": 5925,
-          "mae": 1.3844,
+          "forecast_vintage_pair_count": 5957,
+          "mae": 1.384,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1412
+          "unique_region_valid_hours": 1440
         },
         "24-48h": {
-          "forecast_vintage_pair_count": 7763,
-          "mae": 1.3778,
+          "forecast_vintage_pair_count": 7919,
+          "mae": 1.3768,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1447
+          "unique_region_valid_hours": 1475
         },
         "48h+": {
-          "forecast_vintage_pair_count": 2819,
-          "mae": 1.3386,
+          "forecast_vintage_pair_count": 2863,
+          "mae": 1.3391,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1091
+          "unique_region_valid_hours": 1119
         },
         "6-12h": {
-          "forecast_vintage_pair_count": 2973,
-          "mae": 1.4386,
+          "forecast_vintage_pair_count": 2993,
+          "mae": 1.4375,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1082
+          "unique_region_valid_hours": 1102
         }
       },
-      "mae": 1.3887,
-      "mean_bias": 1.3839,
+      "mae": 1.388,
+      "mean_bias": 1.3829,
       "regional": {
         "chenggong_donghe": {
-          "forecast_vintage_pair_count": 7196,
+          "forecast_vintage_pair_count": 7265,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 0.6504,
+              "forecast_vintage_pair_count": 972,
+              "mae": 0.6471,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 346
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1914,
-              "mae": 0.7608,
+              "forecast_vintage_pair_count": 1922,
+              "mae": 0.7575,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 430
+              "unique_valid_hours": 437
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 0.6909,
+              "forecast_vintage_pair_count": 2509,
+              "mae": 0.6808,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 438
+              "unique_valid_hours": 445
             },
             "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 0.5129,
+              "forecast_vintage_pair_count": 896,
+              "mae": 0.5076,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 0.7253,
+              "forecast_vintage_pair_count": 966,
+              "mae": 0.7213,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 335
+              "unique_valid_hours": 340
             }
           },
-          "mae": 0.6868,
-          "mean_bias": 0.6733,
-          "rmse": 0.7549,
+          "mae": 0.6806,
+          "mean_bias": 0.6662,
+          "rmse": 0.7511,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 474
+          "unique_valid_hours": 481
         },
         "hualien_north": {
-          "forecast_vintage_pair_count": 7196,
+          "forecast_vintage_pair_count": 7265,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 0.6487,
+              "forecast_vintage_pair_count": 972,
+              "mae": 0.6469,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 346
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1914,
-              "mae": 0.6897,
+              "forecast_vintage_pair_count": 1922,
+              "mae": 0.6883,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 430
+              "unique_valid_hours": 437
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 0.6059,
+              "forecast_vintage_pair_count": 2509,
+              "mae": 0.6016,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 438
+              "unique_valid_hours": 445
             },
             "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 0.5219,
+              "forecast_vintage_pair_count": 896,
+              "mae": 0.5196,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 0.6907,
+              "forecast_vintage_pair_count": 966,
+              "mae": 0.6888,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 335
+              "unique_valid_hours": 340
             }
           },
-          "mae": 0.6349,
-          "mean_bias": 0.6349,
-          "rmse": 0.6798,
+          "mae": 0.6321,
+          "mean_bias": 0.6321,
+          "rmse": 0.6773,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 474
+          "unique_valid_hours": 481
         },
         "taitung_south": {
-          "forecast_vintage_pair_count": 882,
+          "forecast_vintage_pair_count": 951,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 92,
-              "mae": 0.7598,
+              "forecast_vintage_pair_count": 98,
+              "mae": 0.7643,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 79
+              "unique_valid_hours": 85
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 183,
-              "mae": 0.7607,
+              "forecast_vintage_pair_count": 191,
+              "mae": 0.7634,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 122
+              "unique_valid_hours": 129
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 353,
-              "mae": 0.7581,
+              "forecast_vintage_pair_count": 392,
+              "mae": 0.7666,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 133
+              "unique_valid_hours": 140
             },
             "48h+": {
-              "forecast_vintage_pair_count": 164,
-              "mae": 0.8244,
+              "forecast_vintage_pair_count": 175,
+              "mae": 0.8291,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 104
+              "unique_valid_hours": 111
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 90,
-              "mae": 0.7033,
+              "forecast_vintage_pair_count": 95,
+              "mae": 0.7074,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 77
+              "unique_valid_hours": 82
             }
           },
-          "mae": 0.7655,
-          "mean_bias": 0.7528,
-          "rmse": 0.9346,
+          "mae": 0.7713,
+          "mean_bias": 0.7595,
+          "rmse": 0.9288,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 133
+          "unique_valid_hours": 140
         },
         "yilan_suao": {
-          "forecast_vintage_pair_count": 7196,
+          "forecast_vintage_pair_count": 7265,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 3.0342,
+              "forecast_vintage_pair_count": 972,
+              "mae": 3.041,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 346
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1914,
-              "mae": 2.7624,
+              "forecast_vintage_pair_count": 1922,
+              "mae": 2.768,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 430
+              "unique_valid_hours": 437
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 2.9251,
+              "forecast_vintage_pair_count": 2509,
+              "mae": 2.9435,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 438
+              "unique_valid_hours": 445
             },
             "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 3.0761,
+              "forecast_vintage_pair_count": 896,
+              "mae": 3.0895,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 2.9686,
+              "forecast_vintage_pair_count": 966,
+              "mae": 2.9742,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 335
+              "unique_valid_hours": 340
             }
           },
-          "mae": 2.9208,
-          "mean_bias": 2.9208,
-          "rmse": 2.9509,
+          "mae": 2.9322,
+          "mean_bias": 2.9322,
+          "rmse": 2.9641,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 474
+          "unique_valid_hours": 481
         }
       },
       "regions_with_exploratory_metrics": 4,
-      "rmse": 1.7758,
-      "sample_count": 22470,
+      "rmse": 1.7802,
+      "sample_count": 22746,
       "status": "exploratory_metrics",
-      "unique_region_valid_hours": 1555
+      "unique_region_valid_hours": 1583
     },
     "wave_height_m": {
-      "forecast_vintage_pair_count": 28624,
+      "forecast_vintage_pair_count": 28899,
       "lead_bands": {
         "0-6h": {
-          "forecast_vintage_pair_count": 3851,
-          "mae": 0.4933,
+          "forecast_vintage_pair_count": 3874,
+          "mae": 0.4927,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1349
+          "unique_region_valid_hours": 1372
         },
         "12-24h": {
-          "forecast_vintage_pair_count": 7621,
-          "mae": 0.4451,
+          "forecast_vintage_pair_count": 7654,
+          "mae": 0.4444,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1705
+          "unique_region_valid_hours": 1733
         },
         "24-48h": {
-          "forecast_vintage_pair_count": 9824,
+          "forecast_vintage_pair_count": 9979,
           "mae": 0.3082,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1736
+          "unique_region_valid_hours": 1764
         },
         "48h+": {
-          "forecast_vintage_pair_count": 3506,
-          "mae": 0.2498,
+          "forecast_vintage_pair_count": 3549,
+          "mae": 0.2515,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1302
+          "unique_region_valid_hours": 1330
         },
         "6-12h": {
-          "forecast_vintage_pair_count": 3822,
-          "mae": 0.5851,
+          "forecast_vintage_pair_count": 3843,
+          "mae": 0.5832,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1326
+          "unique_region_valid_hours": 1347
         }
       },
-      "mae": 0.3994,
-      "mean_bias": 0.2444,
+      "mae": 0.3986,
+      "mean_bias": 0.245,
       "regional": {
         "chenggong_donghe": {
-          "forecast_vintage_pair_count": 7187,
+          "forecast_vintage_pair_count": 7255,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 0.1888,
+              "forecast_vintage_pair_count": 971,
+              "mae": 0.1891,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 345
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1912,
-              "mae": 0.1845,
+              "forecast_vintage_pair_count": 1921,
+              "mae": 0.1843,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 429
+              "unique_valid_hours": 436
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2465,
-              "mae": 0.1867,
+              "forecast_vintage_pair_count": 2503,
+              "mae": 0.186,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 444
+            },
+            "48h+": {
+              "forecast_vintage_pair_count": 894,
+              "mae": 0.1636,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 335
+            },
+            "6-12h": {
+              "forecast_vintage_pair_count": 966,
+              "mae": 0.5263,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 340
+            }
+          },
+          "mae": 0.2285,
+          "mean_bias": -0.0761,
+          "rmse": 0.3564,
+          "status": "exploratory_metrics",
+          "unique_valid_hours": 480
+        },
+        "hualien_north": {
+          "forecast_vintage_pair_count": 7265,
+          "lead_bands": {
+            "0-6h": {
+              "forecast_vintage_pair_count": 972,
+              "mae": 0.5192,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 346
+            },
+            "12-24h": {
+              "forecast_vintage_pair_count": 1922,
+              "mae": 0.291,
               "status": "exploratory_metrics",
               "unique_valid_hours": 437
             },
-            "48h+": {
-              "forecast_vintage_pair_count": 884,
-              "mae": 0.1631,
+            "24-48h": {
+              "forecast_vintage_pair_count": 2509,
+              "mae": 0.2287,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 328
+              "unique_valid_hours": 445
+            },
+            "48h+": {
+              "forecast_vintage_pair_count": 896,
+              "mae": 0.2153,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 960,
-              "mae": 0.5288,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 334
-            }
-          },
-          "mae": 0.2292,
-          "mean_bias": -0.0779,
-          "rmse": 0.3576,
-          "status": "exploratory_metrics",
-          "unique_valid_hours": 473
-        },
-        "hualien_north": {
-          "forecast_vintage_pair_count": 7196,
-          "lead_bands": {
-            "0-6h": {
               "forecast_vintage_pair_count": 966,
-              "mae": 0.5212,
+              "mae": 0.3152,
               "status": "exploratory_metrics",
               "unique_valid_hours": 340
-            },
-            "12-24h": {
-              "forecast_vintage_pair_count": 1914,
-              "mae": 0.2915,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 430
-            },
-            "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 0.2293,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 438
-            },
-            "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 0.2151,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 329
-            },
-            "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 0.316,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 335
             }
           },
-          "mae": 0.2949,
-          "mean_bias": 0.0231,
-          "rmse": 0.4018,
+          "mae": 0.2939,
+          "mean_bias": 0.0245,
+          "rmse": 0.4005,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 474
+          "unique_valid_hours": 481
         },
         "taitung_south": {
-          "forecast_vintage_pair_count": 7045,
+          "forecast_vintage_pair_count": 7114,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 953,
-              "mae": 0.6248,
+              "forecast_vintage_pair_count": 959,
+              "mae": 0.625,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 335
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1881,
-              "mae": 0.642,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 416
-            },
-            "24-48h": {
-              "forecast_vintage_pair_count": 2419,
-              "mae": 0.3768,
+              "forecast_vintage_pair_count": 1889,
+              "mae": 0.6415,
               "status": "exploratory_metrics",
               "unique_valid_hours": 423
             },
-            "48h+": {
-              "forecast_vintage_pair_count": 852,
-              "mae": 0.3051,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 316
-            },
-            "6-12h": {
-              "forecast_vintage_pair_count": 940,
-              "mae": 0.8087,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 322
-            }
-          },
-          "mae": 0.5301,
-          "mean_bias": 0.493,
-          "rmse": 0.6573,
-          "status": "exploratory_metrics",
-          "unique_valid_hours": 459
-        },
-        "yilan_suao": {
-          "forecast_vintage_pair_count": 7196,
-          "lead_bands": {
-            "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 0.6402,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 340
-            },
-            "12-24h": {
-              "forecast_vintage_pair_count": 1914,
-              "mae": 0.6655,
+            "24-48h": {
+              "forecast_vintage_pair_count": 2458,
+              "mae": 0.3778,
               "status": "exploratory_metrics",
               "unique_valid_hours": 430
             },
-            "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 0.4411,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 438
-            },
             "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 0.3177,
+              "forecast_vintage_pair_count": 863,
+              "mae": 0.3089,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 323
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 0.6917,
+              "forecast_vintage_pair_count": 945,
+              "mae": 0.8063,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 335
+              "unique_valid_hours": 327
             }
           },
-          "mae": 0.5458,
-          "mean_bias": 0.5443,
-          "rmse": 0.6259,
+          "mae": 0.5297,
+          "mean_bias": 0.493,
+          "rmse": 0.6564,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 474
+          "unique_valid_hours": 466
+        },
+        "yilan_suao": {
+          "forecast_vintage_pair_count": 7265,
+          "lead_bands": {
+            "0-6h": {
+              "forecast_vintage_pair_count": 972,
+              "mae": 0.6389,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 346
+            },
+            "12-24h": {
+              "forecast_vintage_pair_count": 1922,
+              "mae": 0.6643,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 437
+            },
+            "24-48h": {
+              "forecast_vintage_pair_count": 2509,
+              "mae": 0.4414,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 445
+            },
+            "48h+": {
+              "forecast_vintage_pair_count": 896,
+              "mae": 0.32,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 336
+            },
+            "6-12h": {
+              "forecast_vintage_pair_count": 966,
+              "mae": 0.6898,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 340
+            }
+          },
+          "mae": 0.5448,
+          "mean_bias": 0.5434,
+          "rmse": 0.6246,
+          "status": "exploratory_metrics",
+          "unique_valid_hours": 481
         }
       },
       "regions_with_exploratory_metrics": 4,
-      "rmse": 0.5268,
-      "sample_count": 28624,
+      "rmse": 0.5257,
+      "sample_count": 28899,
       "status": "exploratory_metrics",
-      "unique_region_valid_hours": 1880
+      "unique_region_valid_hours": 1908
     },
     "wave_period_s": {
-      "forecast_vintage_pair_count": 28624,
+      "forecast_vintage_pair_count": 28899,
       "lead_bands": {
         "0-6h": {
-          "forecast_vintage_pair_count": 3851,
+          "forecast_vintage_pair_count": 3874,
           "mae": 1.5719,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1349
+          "unique_region_valid_hours": 1372
         },
         "12-24h": {
-          "forecast_vintage_pair_count": 7621,
-          "mae": 1.7607,
+          "forecast_vintage_pair_count": 7654,
+          "mae": 1.7583,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1705
+          "unique_region_valid_hours": 1733
         },
         "24-48h": {
-          "forecast_vintage_pair_count": 9824,
-          "mae": 1.4741,
+          "forecast_vintage_pair_count": 9979,
+          "mae": 1.4714,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1736
+          "unique_region_valid_hours": 1764
         },
         "48h+": {
-          "forecast_vintage_pair_count": 3506,
-          "mae": 1.3944,
+          "forecast_vintage_pair_count": 3549,
+          "mae": 1.3953,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1302
+          "unique_region_valid_hours": 1330
         },
         "6-12h": {
-          "forecast_vintage_pair_count": 3822,
-          "mae": 1.6236,
+          "forecast_vintage_pair_count": 3843,
+          "mae": 1.6205,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1326
+          "unique_region_valid_hours": 1347
         }
       },
-      "mae": 1.5738,
-      "mean_bias": 1.5687,
+      "mae": 1.5714,
+      "mean_bias": 1.5663,
       "regional": {
         "chenggong_donghe": {
-          "forecast_vintage_pair_count": 7187,
+          "forecast_vintage_pair_count": 7255,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 1.4613,
+              "forecast_vintage_pair_count": 971,
+              "mae": 1.4639,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 345
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1912,
-              "mae": 1.8444,
+              "forecast_vintage_pair_count": 1921,
+              "mae": 1.8424,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 429
+              "unique_valid_hours": 436
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2465,
-              "mae": 1.5355,
+              "forecast_vintage_pair_count": 2503,
+              "mae": 1.5353,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 444
+            },
+            "48h+": {
+              "forecast_vintage_pair_count": 894,
+              "mae": 1.545,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 335
+            },
+            "6-12h": {
+              "forecast_vintage_pair_count": 966,
+              "mae": 1.2261,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 340
+            }
+          },
+          "mae": 1.5671,
+          "mean_bias": 1.558,
+          "rmse": 1.6671,
+          "status": "exploratory_metrics",
+          "unique_valid_hours": 480
+        },
+        "hualien_north": {
+          "forecast_vintage_pair_count": 7265,
+          "lead_bands": {
+            "0-6h": {
+              "forecast_vintage_pair_count": 972,
+              "mae": 1.4467,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 346
+            },
+            "12-24h": {
+              "forecast_vintage_pair_count": 1922,
+              "mae": 1.7614,
               "status": "exploratory_metrics",
               "unique_valid_hours": 437
             },
-            "48h+": {
-              "forecast_vintage_pair_count": 884,
-              "mae": 1.543,
+            "24-48h": {
+              "forecast_vintage_pair_count": 2509,
+              "mae": 1.538,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 328
+              "unique_valid_hours": 445
+            },
+            "48h+": {
+              "forecast_vintage_pair_count": 896,
+              "mae": 1.3696,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 960,
-              "mae": 1.2252,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 334
-            }
-          },
-          "mae": 1.5672,
-          "mean_bias": 1.558,
-          "rmse": 1.6678,
-          "status": "exploratory_metrics",
-          "unique_valid_hours": 473
-        },
-        "hualien_north": {
-          "forecast_vintage_pair_count": 7196,
-          "lead_bands": {
-            "0-6h": {
               "forecast_vintage_pair_count": 966,
-              "mae": 1.4471,
+              "mae": 1.6501,
               "status": "exploratory_metrics",
               "unique_valid_hours": 340
-            },
-            "12-24h": {
-              "forecast_vintage_pair_count": 1914,
-              "mae": 1.7644,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 430
-            },
-            "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 1.5428,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 438
-            },
-            "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 1.3701,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 329
-            },
-            "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 1.6537,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 335
             }
           },
-          "mae": 1.5825,
-          "mean_bias": 1.5774,
-          "rmse": 1.6995,
+          "mae": 1.579,
+          "mean_bias": 1.574,
+          "rmse": 1.6959,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 474
+          "unique_valid_hours": 481
         },
         "taitung_south": {
-          "forecast_vintage_pair_count": 7045,
+          "forecast_vintage_pair_count": 7114,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 953,
-              "mae": 1.4434,
+              "forecast_vintage_pair_count": 959,
+              "mae": 1.4426,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 335
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1881,
-              "mae": 1.5594,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 416
-            },
-            "24-48h": {
-              "forecast_vintage_pair_count": 2419,
-              "mae": 1.2497,
+              "forecast_vintage_pair_count": 1889,
+              "mae": 1.5568,
               "status": "exploratory_metrics",
               "unique_valid_hours": 423
             },
-            "48h+": {
-              "forecast_vintage_pair_count": 852,
-              "mae": 1.2674,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 316
-            },
-            "6-12h": {
-              "forecast_vintage_pair_count": 940,
-              "mae": 1.5957,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 322
-            }
-          },
-          "mae": 1.4069,
-          "mean_bias": 1.4011,
-          "rmse": 1.5344,
-          "status": "exploratory_metrics",
-          "unique_valid_hours": 459
-        },
-        "yilan_suao": {
-          "forecast_vintage_pair_count": 7196,
-          "lead_bands": {
-            "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 1.9343,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 340
-            },
-            "12-24h": {
-              "forecast_vintage_pair_count": 1914,
-              "mae": 1.8713,
+            "24-48h": {
+              "forecast_vintage_pair_count": 2458,
+              "mae": 1.2441,
               "status": "exploratory_metrics",
               "unique_valid_hours": 430
             },
-            "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 1.5638,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 438
-            },
             "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 1.3923,
+              "forecast_vintage_pair_count": 863,
+              "mae": 1.265,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 323
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 2.0186,
+              "forecast_vintage_pair_count": 945,
+              "mae": 1.5919,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 335
+              "unique_valid_hours": 327
             }
           },
-          "mae": 1.735,
-          "mean_bias": 1.7348,
-          "rmse": 1.8073,
+          "mae": 1.4026,
+          "mean_bias": 1.3969,
+          "rmse": 1.5303,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 474
+          "unique_valid_hours": 466
+        },
+        "yilan_suao": {
+          "forecast_vintage_pair_count": 7265,
+          "lead_bands": {
+            "0-6h": {
+              "forecast_vintage_pair_count": 972,
+              "mae": 1.9325,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 346
+            },
+            "12-24h": {
+              "forecast_vintage_pair_count": 1922,
+              "mae": 1.8693,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 437
+            },
+            "24-48h": {
+              "forecast_vintage_pair_count": 2509,
+              "mae": 1.5637,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 445
+            },
+            "48h+": {
+              "forecast_vintage_pair_count": 896,
+              "mae": 1.3969,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 336
+            },
+            "6-12h": {
+              "forecast_vintage_pair_count": 966,
+              "mae": 2.0135,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 340
+            }
+          },
+          "mae": 1.7331,
+          "mean_bias": 1.7329,
+          "rmse": 1.8058,
+          "status": "exploratory_metrics",
+          "unique_valid_hours": 481
         }
       },
       "regions_with_exploratory_metrics": 4,
-      "rmse": 1.6808,
-      "sample_count": 28624,
+      "rmse": 1.6784,
+      "sample_count": 28899,
       "status": "exploratory_metrics",
-      "unique_region_valid_hours": 1880
+      "unique_region_valid_hours": 1908
     },
     "wind_direction_deg": {
-      "forecast_vintage_pair_count": 28943,
+      "forecast_vintage_pair_count": 29288,
       "lead_bands": {
         "0-6h": {
-          "forecast_vintage_pair_count": 3918,
-          "mae": 47.8627,
+          "forecast_vintage_pair_count": 3948,
+          "mae": 47.7784,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1407
+          "unique_region_valid_hours": 1437
         },
         "12-24h": {
-          "forecast_vintage_pair_count": 7559,
-          "mae": 59.0514,
+          "forecast_vintage_pair_count": 7599,
+          "mae": 58.9366,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1801
+          "unique_region_valid_hours": 1836
         },
         "24-48h": {
-          "forecast_vintage_pair_count": 9988,
-          "mae": 58.8233,
+          "forecast_vintage_pair_count": 10183,
+          "mae": 58.416,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1844
+          "unique_region_valid_hours": 1879
         },
         "48h+": {
-          "forecast_vintage_pair_count": 3583,
-          "mae": 55.296,
+          "forecast_vintage_pair_count": 3638,
+          "mae": 54.9622,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1385
+          "unique_region_valid_hours": 1420
         },
         "6-12h": {
-          "forecast_vintage_pair_count": 3895,
-          "mae": 54.5812,
+          "forecast_vintage_pair_count": 3920,
+          "mae": 54.5102,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1391
+          "unique_region_valid_hours": 1416
         }
       },
-      "mae": 56.3916,
-      "mean_bias": -1.3217,
+      "mae": 56.1654,
+      "mean_bias": -1.0928,
       "regional": {
         "chenggong_donghe": {
-          "forecast_vintage_pair_count": 7121,
+          "forecast_vintage_pair_count": 7190,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 33.5072,
+              "forecast_vintage_pair_count": 972,
+              "mae": 33.3827,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 346
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1839,
-              "mae": 28.4171,
+              "forecast_vintage_pair_count": 1847,
+              "mae": 28.373,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 429
+              "unique_valid_hours": 436
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 31.302,
+              "forecast_vintage_pair_count": 2509,
+              "mae": 31.104,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 438
+              "unique_valid_hours": 445
             },
             "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 39.1797,
+              "forecast_vintage_pair_count": 896,
+              "mae": 38.9442,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 34.7076,
+              "forecast_vintage_pair_count": 966,
+              "mae": 34.6211,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 335
+              "unique_valid_hours": 340
             }
           },
-          "mae": 32.2948,
-          "mean_bias": 16.6298,
-          "rmse": 41.2472,
+          "mae": 32.1601,
+          "mean_bias": 16.609,
+          "rmse": 41.1004,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 473
+          "unique_valid_hours": 480
         },
         "fengbin_shitiping": {
-          "forecast_vintage_pair_count": 6623,
+          "forecast_vintage_pair_count": 6692,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 928,
-              "mae": 28.0269,
+              "forecast_vintage_pair_count": 934,
+              "mae": 27.9036,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 308
+              "unique_valid_hours": 314
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1784,
-              "mae": 56.7909,
+              "forecast_vintage_pair_count": 1792,
+              "mae": 56.5776,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 391
+              "unique_valid_hours": 398
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2225,
-              "mae": 49.604,
+              "forecast_vintage_pair_count": 2264,
+              "mae": 48.8953,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 397
+              "unique_valid_hours": 404
             },
             "48h+": {
-              "forecast_vintage_pair_count": 764,
-              "mae": 43.4738,
+              "forecast_vintage_pair_count": 775,
+              "mae": 42.9587,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 294
+              "unique_valid_hours": 301
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 922,
-              "mae": 42.9837,
+              "forecast_vintage_pair_count": 927,
+              "mae": 42.8209,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 309
+              "unique_valid_hours": 314
             }
           },
-          "mae": 46.8878,
-          "mean_bias": -11.2559,
-          "rmse": 54.7027,
+          "mae": 46.4937,
+          "mean_bias": -11.1366,
+          "rmse": 54.4303,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 433
+          "unique_valid_hours": 440
         },
         "hualien_north": {
-          "forecast_vintage_pair_count": 7121,
+          "forecast_vintage_pair_count": 7190,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 84.5135,
+              "forecast_vintage_pair_count": 972,
+              "mae": 84.3652,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 346
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1839,
-              "mae": 106.7148,
+              "forecast_vintage_pair_count": 1847,
+              "mae": 106.5688,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 429
+              "unique_valid_hours": 436
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 94.3217,
+              "forecast_vintage_pair_count": 2509,
+              "mae": 94.1289,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 438
+              "unique_valid_hours": 445
             },
             "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 84.1379,
+              "forecast_vintage_pair_count": 896,
+              "mae": 83.9849,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 84.2341,
+              "forecast_vintage_pair_count": 966,
+              "mae": 84.2717,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 335
+              "unique_valid_hours": 340
             }
           },
-          "mae": 93.5647,
-          "mean_bias": 20.4776,
-          "rmse": 104.6235,
+          "mae": 93.4161,
+          "mean_bias": 20.6619,
+          "rmse": 104.4706,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 473
+          "unique_valid_hours": 480
         },
         "taitung_south": {
-          "forecast_vintage_pair_count": 882,
+          "forecast_vintage_pair_count": 951,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 92,
-              "mae": 21.2717,
+              "forecast_vintage_pair_count": 98,
+              "mae": 20.9388,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 79
+              "unique_valid_hours": 85
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 183,
-              "mae": 21.7869,
+              "forecast_vintage_pair_count": 191,
+              "mae": 21.5969,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 122
+              "unique_valid_hours": 129
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 353,
-              "mae": 21.6601,
+              "forecast_vintage_pair_count": 392,
+              "mae": 21.2347,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 133
+              "unique_valid_hours": 140
             },
             "48h+": {
-              "forecast_vintage_pair_count": 164,
-              "mae": 19.6098,
+              "forecast_vintage_pair_count": 175,
+              "mae": 19.36,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 104
+              "unique_valid_hours": 111
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 90,
-              "mae": 22.8,
+              "forecast_vintage_pair_count": 95,
+              "mae": 22.7684,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 77
+              "unique_valid_hours": 82
             }
           },
-          "mae": 21.381,
-          "mean_bias": 17.0136,
-          "rmse": 25.9043,
+          "mae": 21.0852,
+          "mean_bias": 15.8423,
+          "rmse": 25.5402,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 133
+          "unique_valid_hours": 140
         },
         "yilan_suao": {
-          "forecast_vintage_pair_count": 7196,
+          "forecast_vintage_pair_count": 7265,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 47.1553,
+              "forecast_vintage_pair_count": 972,
+              "mae": 47.3909,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 346
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1914,
-              "mae": 48.3596,
+              "forecast_vintage_pair_count": 1922,
+              "mae": 48.4442,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 430
+              "unique_valid_hours": 437
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 64.4623,
+              "forecast_vintage_pair_count": 2509,
+              "mae": 64.4151,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 438
+              "unique_valid_hours": 445
             },
             "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 59.3892,
+              "forecast_vintage_pair_count": 896,
+              "mae": 59.2934,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 58.9049,
+              "forecast_vintage_pair_count": 966,
+              "mae": 58.9768,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 335
+              "unique_valid_hours": 340
             }
           },
-          "mae": 56.4899,
-          "mean_bias": -33.7623,
-          "rmse": 66.0956,
+          "mae": 56.5574,
+          "mean_bias": -33.1072,
+          "rmse": 66.1545,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 474
+          "unique_valid_hours": 481
         }
       },
       "regions_with_exploratory_metrics": 5,
-      "rmse": 70.0218,
-      "sample_count": 28943,
+      "rmse": 69.8408,
+      "sample_count": 29288,
       "status": "exploratory_metrics",
-      "unique_region_valid_hours": 1986
+      "unique_region_valid_hours": 2021
     },
     "wind_speed_ms": {
-      "forecast_vintage_pair_count": 28774,
+      "forecast_vintage_pair_count": 29119,
       "lead_bands": {
         "0-6h": {
-          "forecast_vintage_pair_count": 3904,
-          "mae": 3.8427,
+          "forecast_vintage_pair_count": 3934,
+          "mae": 3.8257,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1399
+          "unique_region_valid_hours": 1429
         },
         "12-24h": {
-          "forecast_vintage_pair_count": 7526,
-          "mae": 1.9165,
+          "forecast_vintage_pair_count": 7566,
+          "mae": 1.915,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1788
+          "unique_region_valid_hours": 1823
         },
         "24-48h": {
-          "forecast_vintage_pair_count": 9913,
-          "mae": 1.6042,
+          "forecast_vintage_pair_count": 10108,
+          "mae": 1.6053,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1830
+          "unique_region_valid_hours": 1865
         },
         "48h+": {
-          "forecast_vintage_pair_count": 3556,
-          "mae": 1.6826,
+          "forecast_vintage_pair_count": 3611,
+          "mae": 1.682,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1375
+          "unique_region_valid_hours": 1410
         },
         "6-12h": {
-          "forecast_vintage_pair_count": 3875,
-          "mae": 3.6712,
+          "forecast_vintage_pair_count": 3900,
+          "mae": 3.6586,
           "status": "exploratory_metrics",
-          "unique_region_valid_hours": 1379
+          "unique_region_valid_hours": 1404
         }
       },
-      "mae": 2.2776,
-      "mean_bias": -1.7881,
+      "mae": 2.2703,
+      "mean_bias": -1.769,
       "regional": {
         "chenggong_donghe": {
-          "forecast_vintage_pair_count": 6915,
+          "forecast_vintage_pair_count": 6984,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 949,
-              "mae": 1.3232,
+              "forecast_vintage_pair_count": 955,
+              "mae": 1.3251,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 335
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1801,
-              "mae": 1.1874,
+              "forecast_vintage_pair_count": 1809,
+              "mae": 1.1891,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 413
+              "unique_valid_hours": 420
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2383,
-              "mae": 0.8713,
+              "forecast_vintage_pair_count": 2422,
+              "mae": 0.8869,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 421
+              "unique_valid_hours": 428
             },
             "48h+": {
-              "forecast_vintage_pair_count": 843,
-              "mae": 0.8831,
+              "forecast_vintage_pair_count": 854,
+              "mae": 0.8956,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 324
+            },
+            "6-12h": {
+              "forecast_vintage_pair_count": 944,
+              "mae": 1.0512,
+              "status": "exploratory_metrics",
+              "unique_valid_hours": 326
+            }
+          },
+          "mae": 1.0484,
+          "mean_bias": 0.0517,
+          "rmse": 1.3951,
+          "status": "exploratory_metrics",
+          "unique_valid_hours": 463
+        },
+        "fengbin_shitiping": {
+          "forecast_vintage_pair_count": 6729,
+          "lead_bands": {
+            "0-6h": {
+              "forecast_vintage_pair_count": 937,
+              "mae": 4.6355,
               "status": "exploratory_metrics",
               "unique_valid_hours": 317
             },
-            "6-12h": {
-              "forecast_vintage_pair_count": 939,
-              "mae": 1.0471,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 321
-            }
-          },
-          "mae": 1.0409,
-          "mean_bias": 0.0449,
-          "rmse": 1.3882,
-          "status": "exploratory_metrics",
-          "unique_valid_hours": 456
-        },
-        "fengbin_shitiping": {
-          "forecast_vintage_pair_count": 6660,
-          "lead_bands": {
-            "0-6h": {
-              "forecast_vintage_pair_count": 931,
-              "mae": 4.6558,
-              "status": "exploratory_metrics",
-              "unique_valid_hours": 311
-            },
             "12-24h": {
-              "forecast_vintage_pair_count": 1789,
-              "mae": 2.6108,
+              "forecast_vintage_pair_count": 1797,
+              "mae": 2.6057,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 394
+              "unique_valid_hours": 401
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2237,
-              "mae": 2.0144,
+              "forecast_vintage_pair_count": 2276,
+              "mae": 2.0031,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 400
+              "unique_valid_hours": 407
             },
             "48h+": {
-              "forecast_vintage_pair_count": 779,
-              "mae": 1.8053,
+              "forecast_vintage_pair_count": 790,
+              "mae": 1.7982,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 296
+              "unique_valid_hours": 303
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 924,
-              "mae": 5.235,
+              "forecast_vintage_pair_count": 929,
+              "mae": 5.2141,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 311
+              "unique_valid_hours": 316
             }
           },
-          "mae": 2.9662,
-          "mean_bias": -2.9052,
-          "rmse": 3.9279,
+          "mae": 2.9498,
+          "mean_bias": -2.8895,
+          "rmse": 3.9104,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 436
+          "unique_valid_hours": 443
         },
         "hualien_north": {
-          "forecast_vintage_pair_count": 7121,
+          "forecast_vintage_pair_count": 7190,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 6.5497,
+              "forecast_vintage_pair_count": 972,
+              "mae": 6.5247,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 346
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1839,
-              "mae": 1.9529,
+              "forecast_vintage_pair_count": 1847,
+              "mae": 1.9546,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 429
+              "unique_valid_hours": 436
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 1.953,
+              "forecast_vintage_pair_count": 2509,
+              "mae": 1.9574,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 438
+              "unique_valid_hours": 445
             },
             "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 2.2464,
+              "forecast_vintage_pair_count": 896,
+              "mae": 2.2475,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 5.8481,
+              "forecast_vintage_pair_count": 966,
+              "mae": 5.8287,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 335
+              "unique_valid_hours": 340
             }
           },
-          "mae": 3.1387,
-          "mean_bias": -3.0496,
-          "rmse": 4.6434,
+          "mae": 3.1304,
+          "mean_bias": -3.0422,
+          "rmse": 4.6269,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 473
+          "unique_valid_hours": 480
         },
         "taitung_south": {
-          "forecast_vintage_pair_count": 882,
+          "forecast_vintage_pair_count": 951,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 92,
-              "mae": 2.137,
+              "forecast_vintage_pair_count": 98,
+              "mae": 2.1109,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 79
+              "unique_valid_hours": 85
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 183,
-              "mae": 2.565,
+              "forecast_vintage_pair_count": 191,
+              "mae": 2.5443,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 122
+              "unique_valid_hours": 129
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 353,
-              "mae": 2.8099,
+              "forecast_vintage_pair_count": 392,
+              "mae": 2.7562,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 133
+              "unique_valid_hours": 140
             },
             "48h+": {
-              "forecast_vintage_pair_count": 164,
-              "mae": 2.6988,
+              "forecast_vintage_pair_count": 175,
+              "mae": 2.6626,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 104
+              "unique_valid_hours": 111
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 90,
-              "mae": 2.5066,
+              "forecast_vintage_pair_count": 95,
+              "mae": 2.4983,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 77
+              "unique_valid_hours": 82
             }
           },
-          "mae": 2.6373,
-          "mean_bias": 2.3314,
-          "rmse": 3.446,
+          "mae": 2.6042,
+          "mean_bias": 2.3205,
+          "rmse": 3.3891,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 133
+          "unique_valid_hours": 140
         },
         "yilan_suao": {
-          "forecast_vintage_pair_count": 7196,
+          "forecast_vintage_pair_count": 7265,
           "lead_bands": {
             "0-6h": {
-              "forecast_vintage_pair_count": 966,
-              "mae": 2.9898,
+              "forecast_vintage_pair_count": 972,
+              "mae": 2.9758,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 340
+              "unique_valid_hours": 346
             },
             "12-24h": {
-              "forecast_vintage_pair_count": 1914,
-              "mae": 1.8569,
+              "forecast_vintage_pair_count": 1922,
+              "mae": 1.8519,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 430
+              "unique_valid_hours": 437
             },
             "24-48h": {
-              "forecast_vintage_pair_count": 2470,
-              "mae": 1.4185,
+              "forecast_vintage_pair_count": 2509,
+              "mae": 1.4059,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 438
+              "unique_valid_hours": 445
             },
             "48h+": {
-              "forecast_vintage_pair_count": 885,
-              "mae": 1.5839,
+              "forecast_vintage_pair_count": 896,
+              "mae": 1.5721,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 329
+              "unique_valid_hours": 336
             },
             "6-12h": {
-              "forecast_vintage_pair_count": 961,
-              "mae": 2.6639,
+              "forecast_vintage_pair_count": 966,
+              "mae": 2.6546,
               "status": "exploratory_metrics",
-              "unique_valid_hours": 335
+              "unique_valid_hours": 340
             }
           },
-          "mae": 1.9327,
-          "mean_bias": -1.7723,
-          "rmse": 2.4256,
+          "mae": 1.9205,
+          "mean_bias": -1.7566,
+          "rmse": 2.4156,
           "status": "exploratory_metrics",
-          "unique_valid_hours": 474
+          "unique_valid_hours": 481
         }
       },
       "regions_with_exploratory_metrics": 5,
-      "rmse": 3.3475,
-      "sample_count": 28774,
+      "rmse": 3.3343,
+      "sample_count": 29119,
       "status": "exploratory_metrics",
-      "unique_region_valid_hours": 1972
+      "unique_region_valid_hours": 2007
     }
   },
   "variables_with_exploratory_metrics": 7
