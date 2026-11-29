@@ -2,8 +2,8 @@
   "archive_layout": "hourly_environment/YYYY/MM/YYYY-MM-DD.jsonl",
   "catalog_version": "1.0.0",
   "data_types": {
-    "forecast": 58752,
-    "observation": 3055
+    "forecast": 59184,
+    "observation": 3163
   },
   "notes": [
     "Counts distinguish stored records from unique valid hours; forecast vintages and observation revisions may create multiple records per valid hour.",
@@ -1213,7 +1213,7 @@
       "valid_time_min": "2026-11-26T00:00:00+08:00"
     },
     {
-      "collected_at_max": "2026-11-27T20:29:34+00:00",
+      "collected_at_max": "2026-11-29T00:11:12+00:00",
       "collected_at_min": "2026-11-24T19:10:37.787869+00:00",
       "collection_vintages_by_region_type": {
         "chenggong_donghe|forecast": 10,
@@ -1226,15 +1226,15 @@
         "taitung_south|forecast": 10,
         "taitung_south|observation": 4,
         "yilan_suao|forecast": 10,
-        "yilan_suao|observation": 4
+        "yilan_suao|observation": 6
       },
       "data_types": {
         "forecast": 1440,
-        "observation": 135
+        "observation": 156
       },
       "date": "2026-11-27",
       "path": "hourly_environment/2026/11/2026-11-27.jsonl",
-      "record_count": 1575,
+      "record_count": 1596,
       "records_by_region_type": {
         "chenggong_donghe|forecast": 240,
         "chenggong_donghe|observation": 26,
@@ -1246,7 +1246,7 @@
         "taitung_south|forecast": 240,
         "taitung_south|observation": 26,
         "yilan_suao|forecast": 240,
-        "yilan_suao|observation": 33
+        "yilan_suao|observation": 54
       },
       "regions": [
         "chenggong_donghe",
@@ -1256,8 +1256,8 @@
         "taitung_south",
         "yilan_suao"
       ],
-      "sha256": "d509462a266e0dfdd1ae35ca43f6953cfb610b8d3055c3baa34615bb47c96964",
-      "size_bytes": 2163315,
+      "sha256": "8cb2c1d560c1b4877aaa717a2a04aec261e932bebe7bbb31913da9a15b16521f",
+      "size_bytes": 2181750,
       "unique_valid_hours_by_region_type": {
         "chenggong_donghe|forecast": 24,
         "chenggong_donghe|observation": 24,
@@ -1275,40 +1275,40 @@
       "valid_time_min": "2026-11-27T00:00:00+08:00"
     },
     {
-      "collected_at_max": "2026-11-28T11:10:17+00:00",
+      "collected_at_max": "2026-11-29T00:11:12+00:00",
       "collected_at_min": "2026-11-25T23:51:27.213945+00:00",
       "collection_vintages_by_region_type": {
         "chenggong_donghe|forecast": 9,
-        "chenggong_donghe|observation": 4,
+        "chenggong_donghe|observation": 5,
         "fengbin_shitiping|forecast": 9,
-        "fengbin_shitiping|observation": 4,
+        "fengbin_shitiping|observation": 5,
         "hualien_north|forecast": 9,
-        "hualien_north|observation": 4,
+        "hualien_north|observation": 5,
         "hualien_south|forecast": 9,
         "taitung_south|forecast": 9,
-        "taitung_south|observation": 4,
+        "taitung_south|observation": 5,
         "yilan_suao|forecast": 9,
-        "yilan_suao|observation": 4
+        "yilan_suao|observation": 5
       },
       "data_types": {
         "forecast": 1296,
-        "observation": 106
+        "observation": 153
       },
       "date": "2026-11-28",
       "path": "hourly_environment/2026/11/2026-11-28.jsonl",
-      "record_count": 1402,
+      "record_count": 1449,
       "records_by_region_type": {
         "chenggong_donghe|forecast": 216,
-        "chenggong_donghe|observation": 21,
+        "chenggong_donghe|observation": 27,
         "fengbin_shitiping|forecast": 216,
-        "fengbin_shitiping|observation": 19,
+        "fengbin_shitiping|observation": 24,
         "hualien_north|forecast": 216,
-        "hualien_north|observation": 21,
+        "hualien_north|observation": 27,
         "hualien_south|forecast": 216,
         "taitung_south|forecast": 216,
-        "taitung_south|observation": 22,
+        "taitung_south|observation": 28,
         "yilan_suao|forecast": 216,
-        "yilan_suao|observation": 23
+        "yilan_suao|observation": 47
       },
       "regions": [
         "chenggong_donghe",
@@ -1318,48 +1318,59 @@
         "taitung_south",
         "yilan_suao"
       ],
-      "sha256": "5bd68cf1dea8784994c2077ca5e3fccf8279e495d819b5ef66ad7ef68c1520c1",
-      "size_bytes": 1933261,
+      "sha256": "4127ea821389367ff8e09dc5af8fc4c5b5550b506ae3af25447249d9359ca832",
+      "size_bytes": 1974497,
       "unique_valid_hours_by_region_type": {
         "chenggong_donghe|forecast": 24,
-        "chenggong_donghe|observation": 19,
+        "chenggong_donghe|observation": 24,
         "fengbin_shitiping|forecast": 24,
-        "fengbin_shitiping|observation": 19,
+        "fengbin_shitiping|observation": 24,
         "hualien_north|forecast": 24,
-        "hualien_north|observation": 19,
+        "hualien_north|observation": 24,
         "hualien_south|forecast": 24,
         "taitung_south|forecast": 24,
-        "taitung_south|observation": 19,
+        "taitung_south|observation": 24,
         "yilan_suao|forecast": 24,
-        "yilan_suao|observation": 19
+        "yilan_suao|observation": 24
       },
       "valid_time_max": "2026-11-28T23:00:00+08:00",
       "valid_time_min": "2026-11-28T00:00:00+08:00"
     },
     {
-      "collected_at_max": "2026-11-28T16:27:57.402091+00:00",
+      "collected_at_max": "2026-11-29T00:53:35.722533+00:00",
       "collected_at_min": "2026-11-26T17:57:27.562363+00:00",
       "collection_vintages_by_region_type": {
-        "chenggong_donghe|forecast": 9,
-        "fengbin_shitiping|forecast": 9,
-        "hualien_north|forecast": 9,
-        "hualien_south|forecast": 9,
-        "taitung_south|forecast": 9,
-        "yilan_suao|forecast": 9
+        "chenggong_donghe|forecast": 10,
+        "chenggong_donghe|observation": 2,
+        "fengbin_shitiping|forecast": 10,
+        "fengbin_shitiping|observation": 2,
+        "hualien_north|forecast": 10,
+        "hualien_north|observation": 2,
+        "hualien_south|forecast": 10,
+        "taitung_south|forecast": 10,
+        "taitung_south|observation": 2,
+        "yilan_suao|forecast": 10,
+        "yilan_suao|observation": 1
       },
       "data_types": {
-        "forecast": 1296
+        "forecast": 1440,
+        "observation": 40
       },
       "date": "2026-11-29",
       "path": "hourly_environment/2026/11/2026-11-29.jsonl",
-      "record_count": 1296,
+      "record_count": 1480,
       "records_by_region_type": {
-        "chenggong_donghe|forecast": 216,
-        "fengbin_shitiping|forecast": 216,
-        "hualien_north|forecast": 216,
-        "hualien_south|forecast": 216,
-        "taitung_south|forecast": 216,
-        "yilan_suao|forecast": 216
+        "chenggong_donghe|forecast": 240,
+        "chenggong_donghe|observation": 8,
+        "fengbin_shitiping|forecast": 240,
+        "fengbin_shitiping|observation": 8,
+        "hualien_north|forecast": 240,
+        "hualien_north|observation": 8,
+        "hualien_south|forecast": 240,
+        "taitung_south|forecast": 240,
+        "taitung_south|observation": 8,
+        "yilan_suao|forecast": 240,
+        "yilan_suao|observation": 8
       },
       "regions": [
         "chenggong_donghe",
@@ -1369,43 +1380,48 @@
         "taitung_south",
         "yilan_suao"
       ],
-      "sha256": "4da2480ace30b731b34fefcc5626f79ef63372762a9a9457bc125bdbc6e43567",
-      "size_bytes": 1839315,
+      "sha256": "c320f8d7b9f72355d8ffd90b57ecc0a6879d4b5ee4c392a7f30b750832a7dc48",
+      "size_bytes": 2078927,
       "unique_valid_hours_by_region_type": {
         "chenggong_donghe|forecast": 24,
+        "chenggong_donghe|observation": 8,
         "fengbin_shitiping|forecast": 24,
+        "fengbin_shitiping|observation": 8,
         "hualien_north|forecast": 24,
+        "hualien_north|observation": 8,
         "hualien_south|forecast": 24,
         "taitung_south|forecast": 24,
-        "yilan_suao|forecast": 24
+        "taitung_south|observation": 8,
+        "yilan_suao|forecast": 24,
+        "yilan_suao|observation": 8
       },
       "valid_time_max": "2026-11-29T23:00:00+08:00",
       "valid_time_min": "2026-11-29T00:00:00+08:00"
     },
     {
-      "collected_at_max": "2026-11-28T16:27:57.402091+00:00",
+      "collected_at_max": "2026-11-29T00:53:35.722533+00:00",
       "collected_at_min": "2026-11-27T23:48:27.327285+00:00",
       "collection_vintages_by_region_type": {
-        "chenggong_donghe|forecast": 3,
-        "fengbin_shitiping|forecast": 3,
-        "hualien_north|forecast": 3,
-        "hualien_south|forecast": 3,
-        "taitung_south|forecast": 3,
-        "yilan_suao|forecast": 3
+        "chenggong_donghe|forecast": 4,
+        "fengbin_shitiping|forecast": 4,
+        "hualien_north|forecast": 4,
+        "hualien_south|forecast": 4,
+        "taitung_south|forecast": 4,
+        "yilan_suao|forecast": 4
       },
       "data_types": {
-        "forecast": 432
+        "forecast": 576
       },
       "date": "2026-11-30",
       "path": "hourly_environment/2026/11/2026-11-30.jsonl",
-      "record_count": 432,
+      "record_count": 576,
       "records_by_region_type": {
-        "chenggong_donghe|forecast": 72,
-        "fengbin_shitiping|forecast": 72,
-        "hualien_north|forecast": 72,
-        "hualien_south|forecast": 72,
-        "taitung_south|forecast": 72,
-        "yilan_suao|forecast": 72
+        "chenggong_donghe|forecast": 96,
+        "fengbin_shitiping|forecast": 96,
+        "hualien_north|forecast": 96,
+        "hualien_south|forecast": 96,
+        "taitung_south|forecast": 96,
+        "yilan_suao|forecast": 96
       },
       "regions": [
         "chenggong_donghe",
@@ -1415,8 +1431,8 @@
         "taitung_south",
         "yilan_suao"
       ],
-      "sha256": "e94ec5188ae274ed8d2c8b7dfc4d705e8ed03920a523cdc2d14f21f2f36d8fe2",
-      "size_bytes": 613084,
+      "sha256": "d78032813e4c3eeb4c54103424a5414d2fbdbe7bf05c7a1d92bcc4995291385e",
+      "size_bytes": 817451,
       "unique_valid_hours_by_region_type": {
         "chenggong_donghe|forecast": 24,
         "fengbin_shitiping|forecast": 24,
@@ -1429,29 +1445,29 @@
       "valid_time_min": "2026-11-30T00:00:00+08:00"
     },
     {
-      "collected_at_max": "2026-11-28T16:27:57.402091+00:00",
+      "collected_at_max": "2026-11-29T00:53:35.722533+00:00",
       "collected_at_min": "2026-11-28T16:27:57.402091+00:00",
       "collection_vintages_by_region_type": {
-        "chenggong_donghe|forecast": 1,
-        "fengbin_shitiping|forecast": 1,
-        "hualien_north|forecast": 1,
-        "hualien_south|forecast": 1,
-        "taitung_south|forecast": 1,
-        "yilan_suao|forecast": 1
+        "chenggong_donghe|forecast": 2,
+        "fengbin_shitiping|forecast": 2,
+        "hualien_north|forecast": 2,
+        "hualien_south|forecast": 2,
+        "taitung_south|forecast": 2,
+        "yilan_suao|forecast": 2
       },
       "data_types": {
-        "forecast": 144
+        "forecast": 288
       },
       "date": "2026-12-01",
       "path": "hourly_environment/2026/12/2026-12-01.jsonl",
-      "record_count": 144,
+      "record_count": 288,
       "records_by_region_type": {
-        "chenggong_donghe|forecast": 24,
-        "fengbin_shitiping|forecast": 24,
-        "hualien_north|forecast": 24,
-        "hualien_south|forecast": 24,
-        "taitung_south|forecast": 24,
-        "yilan_suao|forecast": 24
+        "chenggong_donghe|forecast": 48,
+        "fengbin_shitiping|forecast": 48,
+        "hualien_north|forecast": 48,
+        "hualien_south|forecast": 48,
+        "taitung_south|forecast": 48,
+        "yilan_suao|forecast": 48
       },
       "regions": [
         "chenggong_donghe",
@@ -1461,8 +1477,8 @@
         "taitung_south",
         "yilan_suao"
       ],
-      "sha256": "60195eac1101086ee3395e45fb0c4be8bc7165e2aa6f88c46a329568ef9dea4e",
-      "size_bytes": 204454,
+      "sha256": "31874cee73ba09edec27ba714a1d00e71a7967668343248bd29bb3f079149199",
+      "size_bytes": 408878,
       "unique_valid_hours_by_region_type": {
         "chenggong_donghe|forecast": 24,
         "fengbin_shitiping|forecast": 24,
@@ -1475,7 +1491,7 @@
       "valid_time_min": "2026-12-01T00:00:00+08:00"
     }
   ],
-  "record_count": 61807,
+  "record_count": 62347,
   "regions": [
     "chenggong_donghe",
     "fengbin_shitiping",
