@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T22:01:07.900611+00:00",
+  "generated_at": "2026-12-04T11:28:18.270830+00:00",
   "data_kind": "historical_forecast_verification",
   "observation_dataset": "O-B0075-001",
   "forecast_dataset": "F-A0021-001",
   "height_datum": "TWVD2001",
-  "observation_history_records": 3915,
-  "forecast_vintage_records": 158358,
-  "forecast_snapshot_count": 41,
-  "matched_event_count": 16798,
+  "observation_history_records": 3993,
+  "forecast_vintage_records": 162318,
+  "forecast_snapshot_count": 42,
+  "matched_event_count": 17290,
   "station_coverage": [
     {
       "station_id": "C4U02",
@@ -17,14 +17,14 @@
       "region_id": "yilan_suao",
       "pair_distance_m": 263,
       "status": "matched",
-      "observation_samples": 645,
+      "observation_samples": 658,
       "median_sampling_interval_minutes": 60.0,
-      "observed_extrema": 110,
-      "forecast_vintages_seen": 41,
-      "forecast_events_in_observation_window": 2887,
-      "eligible_forecast_events_issued_before_target": 2801,
+      "observed_extrema": 112,
+      "forecast_vintages_seen": 42,
+      "forecast_events_in_observation_window": 2972,
+      "eligible_forecast_events_issued_before_target": 2883,
       "unmatched_eligible_forecast_events": 0,
-      "matched_events": 2801
+      "matched_events": 2883
     },
     {
       "station_id": "C4U01",
@@ -33,14 +33,14 @@
       "region_id": "yilan_suao",
       "pair_distance_m": 111,
       "status": "matched",
-      "observation_samples": 644,
+      "observation_samples": 657,
       "median_sampling_interval_minutes": 60.0,
-      "observed_extrema": 116,
-      "forecast_vintages_seen": 41,
-      "forecast_events_in_observation_window": 2869,
-      "eligible_forecast_events_issued_before_target": 2799,
+      "observed_extrema": 118,
+      "forecast_vintages_seen": 42,
+      "forecast_events_in_observation_window": 2954,
+      "eligible_forecast_events_issued_before_target": 2881,
       "unmatched_eligible_forecast_events": 0,
-      "matched_events": 2799
+      "matched_events": 2881
     },
     {
       "station_id": "C4T01",
@@ -49,14 +49,14 @@
       "region_id": "hualien_north",
       "pair_distance_m": 0,
       "status": "matched",
-      "observation_samples": 645,
+      "observation_samples": 658,
       "median_sampling_interval_minutes": 60.0,
-      "observed_extrema": 121,
-      "forecast_vintages_seen": 41,
-      "forecast_events_in_observation_window": 2869,
-      "eligible_forecast_events_issued_before_target": 2800,
+      "observed_extrema": 123,
+      "forecast_vintages_seen": 42,
+      "forecast_events_in_observation_window": 2954,
+      "eligible_forecast_events_issued_before_target": 2882,
       "unmatched_eligible_forecast_events": 0,
-      "matched_events": 2800
+      "matched_events": 2882
     },
     {
       "station_id": "1566",
@@ -65,14 +65,14 @@
       "region_id": "fengbin_shitiping",
       "pair_distance_m": 0,
       "status": "matched",
-      "observation_samples": 646,
+      "observation_samples": 659,
       "median_sampling_interval_minutes": 60.0,
-      "observed_extrema": 117,
-      "forecast_vintages_seen": 41,
-      "forecast_events_in_observation_window": 2868,
-      "eligible_forecast_events_issued_before_target": 2799,
+      "observed_extrema": 119,
+      "forecast_vintages_seen": 42,
+      "forecast_events_in_observation_window": 2953,
+      "eligible_forecast_events_issued_before_target": 2881,
       "unmatched_eligible_forecast_events": 0,
-      "matched_events": 2799
+      "matched_events": 2881
     },
     {
       "station_id": "C4S02",
@@ -81,14 +81,14 @@
       "region_id": "chenggong_donghe",
       "pair_distance_m": 10,
       "status": "matched",
-      "observation_samples": 645,
+      "observation_samples": 658,
       "median_sampling_interval_minutes": 60.0,
-      "observed_extrema": 122,
-      "forecast_vintages_seen": 41,
-      "forecast_events_in_observation_window": 2869,
-      "eligible_forecast_events_issued_before_target": 2799,
+      "observed_extrema": 125,
+      "forecast_vintages_seen": 42,
+      "forecast_events_in_observation_window": 2954,
+      "eligible_forecast_events_issued_before_target": 2881,
       "unmatched_eligible_forecast_events": 0,
-      "matched_events": 2799
+      "matched_events": 2881
     },
     {
       "station_id": "1586",
@@ -97,14 +97,14 @@
       "region_id": "taitung_south",
       "pair_distance_m": 103,
       "status": "matched",
-      "observation_samples": 647,
+      "observation_samples": 660,
       "median_sampling_interval_minutes": 60.0,
-      "observed_extrema": 115,
-      "forecast_vintages_seen": 41,
-      "forecast_events_in_observation_window": 2869,
-      "eligible_forecast_events_issued_before_target": 2800,
+      "observed_extrema": 117,
+      "forecast_vintages_seen": 42,
+      "forecast_events_in_observation_window": 2954,
+      "eligible_forecast_events_issued_before_target": 2882,
       "unmatched_eligible_forecast_events": 0,
-      "matched_events": 2800
+      "matched_events": 2882
     }
   ],
   "accuracy_groups": [
@@ -112,37 +112,37 @@
       "dimension": "overall",
       "entity": "all",
       "lead_time_bucket": "all",
-      "matched_event_count": 16798,
+      "matched_event_count": 17290,
       "mae_height_m": 0.064,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 18.0,
+      "mae_timing_minutes": 17.9,
       "median_absolute_timing_error_minutes": 17.0,
       "first_forecast_time": "2026-11-09T11:22:00+08:00",
-      "last_forecast_time": "2026-12-04T03:18:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "chenggong_donghe",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 40,
-      "mae_height_m": 0.06,
+      "matched_event_count": 41,
+      "mae_height_m": 0.059,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 21.5,
+      "mae_timing_minutes": 21.6,
       "median_absolute_timing_error_minutes": 20.0,
       "first_forecast_time": "2026-11-09T11:42:00+08:00",
-      "last_forecast_time": "2026-12-03T07:25:00+08:00"
+      "last_forecast_time": "2026-12-04T08:25:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "chenggong_donghe",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 40,
-      "mae_height_m": 0.084,
-      "median_absolute_height_error_m": 0.095,
-      "mae_timing_minutes": 19.9,
+      "matched_event_count": 41,
+      "mae_height_m": 0.082,
+      "median_absolute_height_error_m": 0.09,
+      "mae_timing_minutes": 19.8,
       "median_absolute_timing_error_minutes": 21.0,
       "first_forecast_time": "2026-11-09T17:40:00+08:00",
-      "last_forecast_time": "2026-12-03T14:00:00+08:00"
+      "last_forecast_time": "2026-12-04T14:47:00+08:00"
     },
     {
       "dimension": "region",
@@ -160,49 +160,49 @@
       "dimension": "region",
       "entity": "chenggong_donghe",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 140,
-      "mae_height_m": 0.097,
+      "matched_event_count": 142,
+      "mae_height_m": 0.096,
       "median_absolute_height_error_m": 0.12,
-      "mae_timing_minutes": 15.7,
+      "mae_timing_minutes": 15.8,
       "median_absolute_timing_error_minutes": 14.5,
       "first_forecast_time": "2026-11-10T12:12:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:47:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "chenggong_donghe",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 2503,
-      "mae_height_m": 0.063,
+      "matched_event_count": 2581,
+      "mae_height_m": 0.062,
       "median_absolute_height_error_m": 0.06,
-      "mae_timing_minutes": 18.5,
+      "mae_timing_minutes": 18.6,
       "median_absolute_timing_error_minutes": 19.0,
       "first_forecast_time": "2026-11-11T07:28:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:47:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "fengbin_shitiping",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 42,
+      "matched_event_count": 43,
       "mae_height_m": 0.039,
       "median_absolute_height_error_m": 0.02,
-      "mae_timing_minutes": 16.5,
+      "mae_timing_minutes": 16.1,
       "median_absolute_timing_error_minutes": 22.0,
       "first_forecast_time": "2026-11-09T11:22:00+08:00",
-      "last_forecast_time": "2026-12-03T07:05:00+08:00"
+      "last_forecast_time": "2026-12-04T08:01:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "fengbin_shitiping",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 39,
-      "mae_height_m": 0.053,
+      "matched_event_count": 40,
+      "mae_height_m": 0.051,
       "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 17.3,
-      "median_absolute_timing_error_minutes": 11.0,
+      "mae_timing_minutes": 17.8,
+      "median_absolute_timing_error_minutes": 11.5,
       "first_forecast_time": "2026-11-09T17:22:00+08:00",
-      "last_forecast_time": "2026-12-03T13:40:00+08:00"
+      "last_forecast_time": "2026-12-04T14:26:00+08:00"
     },
     {
       "dimension": "region",
@@ -220,49 +220,49 @@
       "dimension": "region",
       "entity": "fengbin_shitiping",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 149,
+      "matched_event_count": 151,
       "mae_height_m": 0.062,
       "median_absolute_height_error_m": 0.04,
       "mae_timing_minutes": 20.9,
       "median_absolute_timing_error_minutes": 18.0,
       "first_forecast_time": "2026-11-10T11:54:00+08:00",
-      "last_forecast_time": "2026-12-04T02:28:00+08:00"
+      "last_forecast_time": "2026-12-04T14:26:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "fengbin_shitiping",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 2493,
-      "mae_height_m": 0.05,
+      "matched_event_count": 2571,
+      "mae_height_m": 0.049,
       "median_absolute_height_error_m": 0.04,
       "mae_timing_minutes": 16.2,
       "median_absolute_timing_error_minutes": 11.0,
       "first_forecast_time": "2026-11-11T07:11:00+08:00",
-      "last_forecast_time": "2026-12-04T02:28:00+08:00"
+      "last_forecast_time": "2026-12-04T14:26:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "hualien_north",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 41,
+      "matched_event_count": 42,
       "mae_height_m": 0.032,
       "median_absolute_height_error_m": 0.03,
-      "mae_timing_minutes": 18.7,
+      "mae_timing_minutes": 19.1,
       "median_absolute_timing_error_minutes": 19.0,
       "first_forecast_time": "2026-11-09T11:43:00+08:00",
-      "last_forecast_time": "2026-12-03T07:36:00+08:00"
+      "last_forecast_time": "2026-12-04T08:33:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "hualien_north",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 39,
-      "mae_height_m": 0.069,
+      "matched_event_count": 40,
+      "mae_height_m": 0.068,
       "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 18.9,
+      "mae_timing_minutes": 18.7,
       "median_absolute_timing_error_minutes": 21.0,
       "first_forecast_time": "2026-11-09T17:41:00+08:00",
-      "last_forecast_time": "2026-12-02T06:34:00+08:00"
+      "last_forecast_time": "2026-12-04T14:52:00+08:00"
     },
     {
       "dimension": "region",
@@ -280,49 +280,49 @@
       "dimension": "region",
       "entity": "hualien_north",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 140,
-      "mae_height_m": 0.065,
-      "median_absolute_height_error_m": 0.055,
-      "mae_timing_minutes": 15.8,
+      "matched_event_count": 142,
+      "mae_height_m": 0.064,
+      "median_absolute_height_error_m": 0.05,
+      "mae_timing_minutes": 15.9,
       "median_absolute_timing_error_minutes": 15.0,
       "first_forecast_time": "2026-11-10T12:12:00+08:00",
-      "last_forecast_time": "2026-12-04T02:58:00+08:00"
+      "last_forecast_time": "2026-12-04T14:52:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "hualien_north",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 2503,
+      "matched_event_count": 2581,
       "mae_height_m": 0.036,
-      "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 18.3,
+      "median_absolute_height_error_m": 0.03,
+      "mae_timing_minutes": 18.4,
       "median_absolute_timing_error_minutes": 18.0,
       "first_forecast_time": "2026-11-11T07:33:00+08:00",
-      "last_forecast_time": "2026-12-04T02:58:00+08:00"
+      "last_forecast_time": "2026-12-04T14:52:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "taitung_south",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 43,
-      "mae_height_m": 0.134,
-      "median_absolute_height_error_m": 0.12,
-      "mae_timing_minutes": 19.4,
+      "matched_event_count": 44,
+      "mae_height_m": 0.133,
+      "median_absolute_height_error_m": 0.115,
+      "mae_timing_minutes": 19.5,
       "median_absolute_timing_error_minutes": 21.0,
       "first_forecast_time": "2026-11-09T11:38:00+08:00",
-      "last_forecast_time": "2026-12-03T07:37:00+08:00"
+      "last_forecast_time": "2026-12-04T08:33:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "taitung_south",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 38,
+      "matched_event_count": 39,
       "mae_height_m": 0.141,
-      "median_absolute_height_error_m": 0.145,
-      "mae_timing_minutes": 21.4,
-      "median_absolute_timing_error_minutes": 24.5,
+      "median_absolute_height_error_m": 0.15,
+      "mae_timing_minutes": 21.1,
+      "median_absolute_timing_error_minutes": 24.0,
       "first_forecast_time": "2026-11-09T17:39:00+08:00",
-      "last_forecast_time": "2026-12-02T06:36:00+08:00"
+      "last_forecast_time": "2026-12-04T14:54:00+08:00"
     },
     {
       "dimension": "region",
@@ -340,49 +340,49 @@
       "dimension": "region",
       "entity": "taitung_south",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 144,
-      "mae_height_m": 0.164,
+      "matched_event_count": 146,
+      "mae_height_m": 0.163,
       "median_absolute_height_error_m": 0.16,
       "mae_timing_minutes": 16.3,
       "median_absolute_timing_error_minutes": 15.0,
       "first_forecast_time": "2026-11-10T12:06:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:54:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "taitung_south",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 2499,
+      "matched_event_count": 2577,
       "mae_height_m": 0.123,
       "median_absolute_height_error_m": 0.12,
-      "mae_timing_minutes": 18.7,
+      "mae_timing_minutes": 18.6,
       "median_absolute_timing_error_minutes": 19.0,
       "first_forecast_time": "2026-11-11T07:30:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:54:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "yilan_suao",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 84,
-      "mae_height_m": 0.04,
+      "matched_event_count": 86,
+      "mae_height_m": 0.041,
       "median_absolute_height_error_m": 0.03,
-      "mae_timing_minutes": 18.5,
+      "mae_timing_minutes": 18.4,
       "median_absolute_timing_error_minutes": 15.0,
       "first_forecast_time": "2026-11-09T11:30:00+08:00",
-      "last_forecast_time": "2026-12-03T07:55:00+08:00"
+      "last_forecast_time": "2026-12-04T08:53:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "yilan_suao",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 65,
-      "mae_height_m": 0.047,
+      "matched_event_count": 67,
+      "mae_height_m": 0.048,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 19.2,
+      "mae_timing_minutes": 19.0,
       "median_absolute_timing_error_minutes": 21.0,
       "first_forecast_time": "2026-11-09T17:25:00+08:00",
-      "last_forecast_time": "2026-12-02T06:53:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "region",
@@ -400,49 +400,49 @@
       "dimension": "region",
       "entity": "yilan_suao",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 292,
+      "matched_event_count": 296,
       "mae_height_m": 0.066,
       "median_absolute_height_error_m": 0.06,
       "mae_timing_minutes": 17.4,
       "median_absolute_timing_error_minutes": 16.0,
       "first_forecast_time": "2026-11-10T07:29:00+08:00",
-      "last_forecast_time": "2026-12-04T03:18:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "region",
       "entity": "yilan_suao",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 5006,
-      "mae_height_m": 0.052,
+      "matched_event_count": 5162,
+      "mae_height_m": 0.053,
       "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 18.3,
+      "mae_timing_minutes": 18.2,
       "median_absolute_timing_error_minutes": 16.0,
       "first_forecast_time": "2026-11-11T07:29:00+08:00",
-      "last_forecast_time": "2026-12-04T03:18:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "1566",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 42,
+      "matched_event_count": 43,
       "mae_height_m": 0.039,
       "median_absolute_height_error_m": 0.02,
-      "mae_timing_minutes": 16.5,
+      "mae_timing_minutes": 16.1,
       "median_absolute_timing_error_minutes": 22.0,
       "first_forecast_time": "2026-11-09T11:22:00+08:00",
-      "last_forecast_time": "2026-12-03T07:05:00+08:00"
+      "last_forecast_time": "2026-12-04T08:01:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "1566",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 39,
-      "mae_height_m": 0.053,
+      "matched_event_count": 40,
+      "mae_height_m": 0.051,
       "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 17.3,
-      "median_absolute_timing_error_minutes": 11.0,
+      "mae_timing_minutes": 17.8,
+      "median_absolute_timing_error_minutes": 11.5,
       "first_forecast_time": "2026-11-09T17:22:00+08:00",
-      "last_forecast_time": "2026-12-03T13:40:00+08:00"
+      "last_forecast_time": "2026-12-04T14:26:00+08:00"
     },
     {
       "dimension": "station",
@@ -460,49 +460,49 @@
       "dimension": "station",
       "entity": "1566",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 149,
+      "matched_event_count": 151,
       "mae_height_m": 0.062,
       "median_absolute_height_error_m": 0.04,
       "mae_timing_minutes": 20.9,
       "median_absolute_timing_error_minutes": 18.0,
       "first_forecast_time": "2026-11-10T11:54:00+08:00",
-      "last_forecast_time": "2026-12-04T02:28:00+08:00"
+      "last_forecast_time": "2026-12-04T14:26:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "1566",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 2493,
-      "mae_height_m": 0.05,
+      "matched_event_count": 2571,
+      "mae_height_m": 0.049,
       "median_absolute_height_error_m": 0.04,
       "mae_timing_minutes": 16.2,
       "median_absolute_timing_error_minutes": 11.0,
       "first_forecast_time": "2026-11-11T07:11:00+08:00",
-      "last_forecast_time": "2026-12-04T02:28:00+08:00"
+      "last_forecast_time": "2026-12-04T14:26:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "1586",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 43,
-      "mae_height_m": 0.134,
-      "median_absolute_height_error_m": 0.12,
-      "mae_timing_minutes": 19.4,
+      "matched_event_count": 44,
+      "mae_height_m": 0.133,
+      "median_absolute_height_error_m": 0.115,
+      "mae_timing_minutes": 19.5,
       "median_absolute_timing_error_minutes": 21.0,
       "first_forecast_time": "2026-11-09T11:38:00+08:00",
-      "last_forecast_time": "2026-12-03T07:37:00+08:00"
+      "last_forecast_time": "2026-12-04T08:33:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "1586",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 38,
+      "matched_event_count": 39,
       "mae_height_m": 0.141,
-      "median_absolute_height_error_m": 0.145,
-      "mae_timing_minutes": 21.4,
-      "median_absolute_timing_error_minutes": 24.5,
+      "median_absolute_height_error_m": 0.15,
+      "mae_timing_minutes": 21.1,
+      "median_absolute_timing_error_minutes": 24.0,
       "first_forecast_time": "2026-11-09T17:39:00+08:00",
-      "last_forecast_time": "2026-12-02T06:36:00+08:00"
+      "last_forecast_time": "2026-12-04T14:54:00+08:00"
     },
     {
       "dimension": "station",
@@ -520,49 +520,49 @@
       "dimension": "station",
       "entity": "1586",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 144,
-      "mae_height_m": 0.164,
+      "matched_event_count": 146,
+      "mae_height_m": 0.163,
       "median_absolute_height_error_m": 0.16,
       "mae_timing_minutes": 16.3,
       "median_absolute_timing_error_minutes": 15.0,
       "first_forecast_time": "2026-11-10T12:06:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:54:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "1586",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 2499,
+      "matched_event_count": 2577,
       "mae_height_m": 0.123,
       "median_absolute_height_error_m": 0.12,
-      "mae_timing_minutes": 18.7,
+      "mae_timing_minutes": 18.6,
       "median_absolute_timing_error_minutes": 19.0,
       "first_forecast_time": "2026-11-11T07:30:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:54:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4S02",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 40,
-      "mae_height_m": 0.06,
+      "matched_event_count": 41,
+      "mae_height_m": 0.059,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 21.5,
+      "mae_timing_minutes": 21.6,
       "median_absolute_timing_error_minutes": 20.0,
       "first_forecast_time": "2026-11-09T11:42:00+08:00",
-      "last_forecast_time": "2026-12-03T07:25:00+08:00"
+      "last_forecast_time": "2026-12-04T08:25:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4S02",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 40,
-      "mae_height_m": 0.084,
-      "median_absolute_height_error_m": 0.095,
-      "mae_timing_minutes": 19.9,
+      "matched_event_count": 41,
+      "mae_height_m": 0.082,
+      "median_absolute_height_error_m": 0.09,
+      "mae_timing_minutes": 19.8,
       "median_absolute_timing_error_minutes": 21.0,
       "first_forecast_time": "2026-11-09T17:40:00+08:00",
-      "last_forecast_time": "2026-12-03T14:00:00+08:00"
+      "last_forecast_time": "2026-12-04T14:47:00+08:00"
     },
     {
       "dimension": "station",
@@ -580,49 +580,49 @@
       "dimension": "station",
       "entity": "C4S02",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 140,
-      "mae_height_m": 0.097,
+      "matched_event_count": 142,
+      "mae_height_m": 0.096,
       "median_absolute_height_error_m": 0.12,
-      "mae_timing_minutes": 15.7,
+      "mae_timing_minutes": 15.8,
       "median_absolute_timing_error_minutes": 14.5,
       "first_forecast_time": "2026-11-10T12:12:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:47:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4S02",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 2503,
-      "mae_height_m": 0.063,
+      "matched_event_count": 2581,
+      "mae_height_m": 0.062,
       "median_absolute_height_error_m": 0.06,
-      "mae_timing_minutes": 18.5,
+      "mae_timing_minutes": 18.6,
       "median_absolute_timing_error_minutes": 19.0,
       "first_forecast_time": "2026-11-11T07:28:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:47:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4T01",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 41,
+      "matched_event_count": 42,
       "mae_height_m": 0.032,
       "median_absolute_height_error_m": 0.03,
-      "mae_timing_minutes": 18.7,
+      "mae_timing_minutes": 19.1,
       "median_absolute_timing_error_minutes": 19.0,
       "first_forecast_time": "2026-11-09T11:43:00+08:00",
-      "last_forecast_time": "2026-12-03T07:36:00+08:00"
+      "last_forecast_time": "2026-12-04T08:33:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4T01",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 39,
-      "mae_height_m": 0.069,
+      "matched_event_count": 40,
+      "mae_height_m": 0.068,
       "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 18.9,
+      "mae_timing_minutes": 18.7,
       "median_absolute_timing_error_minutes": 21.0,
       "first_forecast_time": "2026-11-09T17:41:00+08:00",
-      "last_forecast_time": "2026-12-02T06:34:00+08:00"
+      "last_forecast_time": "2026-12-04T14:52:00+08:00"
     },
     {
       "dimension": "station",
@@ -640,49 +640,49 @@
       "dimension": "station",
       "entity": "C4T01",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 140,
-      "mae_height_m": 0.065,
-      "median_absolute_height_error_m": 0.055,
-      "mae_timing_minutes": 15.8,
+      "matched_event_count": 142,
+      "mae_height_m": 0.064,
+      "median_absolute_height_error_m": 0.05,
+      "mae_timing_minutes": 15.9,
       "median_absolute_timing_error_minutes": 15.0,
       "first_forecast_time": "2026-11-10T12:12:00+08:00",
-      "last_forecast_time": "2026-12-04T02:58:00+08:00"
+      "last_forecast_time": "2026-12-04T14:52:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4T01",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 2503,
+      "matched_event_count": 2581,
       "mae_height_m": 0.036,
-      "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 18.3,
+      "median_absolute_height_error_m": 0.03,
+      "mae_timing_minutes": 18.4,
       "median_absolute_timing_error_minutes": 18.0,
       "first_forecast_time": "2026-11-11T07:33:00+08:00",
-      "last_forecast_time": "2026-12-04T02:58:00+08:00"
+      "last_forecast_time": "2026-12-04T14:52:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4U01",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 42,
+      "matched_event_count": 43,
       "mae_height_m": 0.035,
       "median_absolute_height_error_m": 0.02,
       "mae_timing_minutes": 21.5,
       "median_absolute_timing_error_minutes": 25.0,
       "first_forecast_time": "2026-11-09T11:30:00+08:00",
-      "last_forecast_time": "2026-12-03T07:31:00+08:00"
+      "last_forecast_time": "2026-12-04T08:23:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4U01",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 38,
-      "mae_height_m": 0.04,
+      "matched_event_count": 39,
+      "mae_height_m": 0.042,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 19.6,
+      "mae_timing_minutes": 19.5,
       "median_absolute_timing_error_minutes": 21.0,
       "first_forecast_time": "2026-11-09T17:25:00+08:00",
-      "last_forecast_time": "2026-12-02T06:32:00+08:00"
+      "last_forecast_time": "2026-12-04T14:44:00+08:00"
     },
     {
       "dimension": "station",
@@ -700,49 +700,49 @@
       "dimension": "station",
       "entity": "C4U01",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 147,
+      "matched_event_count": 149,
       "mae_height_m": 0.06,
       "median_absolute_height_error_m": 0.06,
-      "mae_timing_minutes": 16.2,
+      "mae_timing_minutes": 16.3,
       "median_absolute_timing_error_minutes": 14.0,
       "first_forecast_time": "2026-11-10T11:59:00+08:00",
-      "last_forecast_time": "2026-12-04T02:43:00+08:00"
+      "last_forecast_time": "2026-12-04T14:44:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4U01",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 2496,
-      "mae_height_m": 0.044,
+      "matched_event_count": 2574,
+      "mae_height_m": 0.045,
       "median_absolute_height_error_m": 0.03,
-      "mae_timing_minutes": 18.6,
+      "mae_timing_minutes": 18.7,
       "median_absolute_timing_error_minutes": 19.0,
       "first_forecast_time": "2026-11-11T07:29:00+08:00",
-      "last_forecast_time": "2026-12-04T02:43:00+08:00"
+      "last_forecast_time": "2026-12-04T14:44:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4U02",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 42,
-      "mae_height_m": 0.046,
-      "median_absolute_height_error_m": 0.045,
-      "mae_timing_minutes": 15.5,
+      "matched_event_count": 43,
+      "mae_height_m": 0.048,
+      "median_absolute_height_error_m": 0.05,
+      "mae_timing_minutes": 15.3,
       "median_absolute_timing_error_minutes": 11.0,
       "first_forecast_time": "2026-11-09T12:05:00+08:00",
-      "last_forecast_time": "2026-12-03T07:55:00+08:00"
+      "last_forecast_time": "2026-12-04T08:53:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4U02",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 27,
-      "mae_height_m": 0.057,
-      "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 18.6,
+      "matched_event_count": 28,
+      "mae_height_m": 0.058,
+      "median_absolute_height_error_m": 0.045,
+      "mae_timing_minutes": 18.2,
       "median_absolute_timing_error_minutes": 11.0,
       "first_forecast_time": "2026-11-09T17:49:00+08:00",
-      "last_forecast_time": "2026-12-02T06:53:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "station",
@@ -760,37 +760,37 @@
       "dimension": "station",
       "entity": "C4U02",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 145,
+      "matched_event_count": 147,
       "mae_height_m": 0.072,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 18.6,
+      "mae_timing_minutes": 18.5,
       "median_absolute_timing_error_minutes": 16.0,
       "first_forecast_time": "2026-11-10T07:29:00+08:00",
-      "last_forecast_time": "2026-12-04T03:18:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "station",
       "entity": "C4U02",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 2510,
-      "mae_height_m": 0.059,
-      "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 18.1,
-      "median_absolute_timing_error_minutes": 14.0,
+      "matched_event_count": 2588,
+      "mae_height_m": 0.06,
+      "median_absolute_height_error_m": 0.05,
+      "mae_timing_minutes": 17.7,
+      "median_absolute_timing_error_minutes": 13.0,
       "first_forecast_time": "2026-11-11T08:08:00+08:00",
-      "last_forecast_time": "2026-12-04T03:18:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "1566|乾潮",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 15,
-      "mae_height_m": 0.06,
+      "matched_event_count": 16,
+      "mae_height_m": 0.059,
       "median_absolute_height_error_m": 0.06,
-      "mae_timing_minutes": 15.0,
-      "median_absolute_timing_error_minutes": 22.0,
+      "mae_timing_minutes": 14.1,
+      "median_absolute_timing_error_minutes": 16.5,
       "first_forecast_time": "2026-11-09T11:22:00+08:00",
-      "last_forecast_time": "2026-12-03T07:05:00+08:00"
+      "last_forecast_time": "2026-12-04T08:01:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -820,25 +820,25 @@
       "dimension": "station_tide",
       "entity": "1566|乾潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 76,
-      "mae_height_m": 0.084,
+      "matched_event_count": 77,
+      "mae_height_m": 0.083,
       "median_absolute_height_error_m": 0.09,
-      "mae_timing_minutes": 19.3,
+      "mae_timing_minutes": 19.1,
       "median_absolute_timing_error_minutes": 22.0,
       "first_forecast_time": "2026-11-10T11:54:00+08:00",
-      "last_forecast_time": "2026-12-03T07:05:00+08:00"
+      "last_forecast_time": "2026-12-04T08:01:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "1566|乾潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1231,
+      "matched_event_count": 1270,
       "mae_height_m": 0.056,
-      "median_absolute_height_error_m": 0.06,
-      "mae_timing_minutes": 17.9,
+      "median_absolute_height_error_m": 0.05,
+      "mae_timing_minutes": 17.4,
       "median_absolute_timing_error_minutes": 11.0,
       "first_forecast_time": "2026-11-11T12:26:00+08:00",
-      "last_forecast_time": "2026-12-03T20:19:00+08:00"
+      "last_forecast_time": "2026-12-04T08:01:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -856,13 +856,13 @@
       "dimension": "station_tide",
       "entity": "1566|滿潮",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 15,
-      "mae_height_m": 0.06,
+      "matched_event_count": 16,
+      "mae_height_m": 0.056,
       "median_absolute_height_error_m": 0.02,
-      "mae_timing_minutes": 21.3,
+      "mae_timing_minutes": 22.1,
       "median_absolute_timing_error_minutes": 22.0,
       "first_forecast_time": "2026-11-09T17:22:00+08:00",
-      "last_forecast_time": "2026-12-03T13:40:00+08:00"
+      "last_forecast_time": "2026-12-04T14:26:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -880,37 +880,37 @@
       "dimension": "station_tide",
       "entity": "1566|滿潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 73,
-      "mae_height_m": 0.04,
+      "matched_event_count": 74,
+      "mae_height_m": 0.039,
       "median_absolute_height_error_m": 0.03,
-      "mae_timing_minutes": 22.6,
-      "median_absolute_timing_error_minutes": 13.0,
+      "mae_timing_minutes": 22.7,
+      "median_absolute_timing_error_minutes": 13.5,
       "first_forecast_time": "2026-11-10T17:52:00+08:00",
-      "last_forecast_time": "2026-12-04T02:28:00+08:00"
+      "last_forecast_time": "2026-12-04T14:26:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "1566|滿潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1262,
-      "mae_height_m": 0.043,
+      "matched_event_count": 1301,
+      "mae_height_m": 0.042,
       "median_absolute_height_error_m": 0.02,
-      "mae_timing_minutes": 14.4,
-      "median_absolute_timing_error_minutes": 11.0,
+      "mae_timing_minutes": 15.0,
+      "median_absolute_timing_error_minutes": 12.0,
       "first_forecast_time": "2026-11-11T07:11:00+08:00",
-      "last_forecast_time": "2026-12-04T02:28:00+08:00"
+      "last_forecast_time": "2026-12-04T14:26:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "1586|乾潮",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 15,
-      "mae_height_m": 0.167,
-      "median_absolute_height_error_m": 0.2,
-      "mae_timing_minutes": 17.8,
+      "matched_event_count": 16,
+      "mae_height_m": 0.161,
+      "median_absolute_height_error_m": 0.195,
+      "mae_timing_minutes": 18.4,
       "median_absolute_timing_error_minutes": 22.0,
       "first_forecast_time": "2026-11-09T11:38:00+08:00",
-      "last_forecast_time": "2026-12-03T07:37:00+08:00"
+      "last_forecast_time": "2026-12-04T08:33:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -940,25 +940,25 @@
       "dimension": "station_tide",
       "entity": "1586|乾潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 73,
-      "mae_height_m": 0.186,
-      "median_absolute_height_error_m": 0.22,
-      "mae_timing_minutes": 15.0,
+      "matched_event_count": 74,
+      "mae_height_m": 0.185,
+      "median_absolute_height_error_m": 0.215,
+      "mae_timing_minutes": 15.1,
       "median_absolute_timing_error_minutes": 15.0,
       "first_forecast_time": "2026-11-10T12:06:00+08:00",
-      "last_forecast_time": "2026-12-03T07:37:00+08:00"
+      "last_forecast_time": "2026-12-04T08:33:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "1586|乾潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1234,
-      "mae_height_m": 0.126,
+      "matched_event_count": 1273,
+      "mae_height_m": 0.125,
       "median_absolute_height_error_m": 0.11,
-      "mae_timing_minutes": 18.4,
+      "mae_timing_minutes": 18.7,
       "median_absolute_timing_error_minutes": 18.0,
       "first_forecast_time": "2026-11-11T12:34:00+08:00",
-      "last_forecast_time": "2026-12-03T20:38:00+08:00"
+      "last_forecast_time": "2026-12-04T08:33:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -976,13 +976,13 @@
       "dimension": "station_tide",
       "entity": "1586|滿潮",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 14,
-      "mae_height_m": 0.118,
+      "matched_event_count": 15,
+      "mae_height_m": 0.12,
       "median_absolute_height_error_m": 0.11,
-      "mae_timing_minutes": 22.0,
+      "mae_timing_minutes": 20.9,
       "median_absolute_timing_error_minutes": 21.0,
       "first_forecast_time": "2026-11-09T17:39:00+08:00",
-      "last_forecast_time": "2026-11-30T22:29:00+08:00"
+      "last_forecast_time": "2026-12-04T14:54:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1000,37 +1000,37 @@
       "dimension": "station_tide",
       "entity": "1586|滿潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 71,
+      "matched_event_count": 72,
       "mae_height_m": 0.141,
-      "median_absolute_height_error_m": 0.16,
-      "mae_timing_minutes": 17.8,
+      "median_absolute_height_error_m": 0.155,
+      "mae_timing_minutes": 17.6,
       "median_absolute_timing_error_minutes": 16.0,
       "first_forecast_time": "2026-11-10T18:07:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:54:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "1586|滿潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1265,
-      "mae_height_m": 0.12,
+      "matched_event_count": 1304,
+      "mae_height_m": 0.121,
       "median_absolute_height_error_m": 0.12,
-      "mae_timing_minutes": 18.9,
+      "mae_timing_minutes": 18.5,
       "median_absolute_timing_error_minutes": 19.0,
       "first_forecast_time": "2026-11-11T07:30:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:54:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4S02|乾潮",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 14,
-      "mae_height_m": 0.072,
+      "matched_event_count": 15,
+      "mae_height_m": 0.07,
       "median_absolute_height_error_m": 0.07,
-      "mae_timing_minutes": 22.4,
+      "mae_timing_minutes": 22.6,
       "median_absolute_timing_error_minutes": 18.0,
       "first_forecast_time": "2026-11-09T11:42:00+08:00",
-      "last_forecast_time": "2026-12-03T07:25:00+08:00"
+      "last_forecast_time": "2026-12-04T08:25:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1060,25 +1060,25 @@
       "dimension": "station_tide",
       "entity": "C4S02|乾潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 69,
-      "mae_height_m": 0.103,
+      "matched_event_count": 70,
+      "mae_height_m": 0.102,
       "median_absolute_height_error_m": 0.12,
-      "mae_timing_minutes": 13.7,
+      "mae_timing_minutes": 13.8,
       "median_absolute_timing_error_minutes": 14.0,
       "first_forecast_time": "2026-11-10T12:12:00+08:00",
-      "last_forecast_time": "2026-12-03T07:25:00+08:00"
+      "last_forecast_time": "2026-12-04T08:25:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4S02|乾潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1238,
-      "mae_height_m": 0.071,
+      "matched_event_count": 1277,
+      "mae_height_m": 0.07,
       "median_absolute_height_error_m": 0.07,
-      "mae_timing_minutes": 19.2,
+      "mae_timing_minutes": 19.4,
       "median_absolute_timing_error_minutes": 20.0,
       "first_forecast_time": "2026-11-11T12:43:00+08:00",
-      "last_forecast_time": "2026-12-03T20:36:00+08:00"
+      "last_forecast_time": "2026-12-04T08:25:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1096,13 +1096,13 @@
       "dimension": "station_tide",
       "entity": "C4S02|滿潮",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 15,
-      "mae_height_m": 0.061,
+      "matched_event_count": 16,
+      "mae_height_m": 0.058,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 19.5,
+      "mae_timing_minutes": 19.1,
       "median_absolute_timing_error_minutes": 20.0,
       "first_forecast_time": "2026-11-09T17:40:00+08:00",
-      "last_forecast_time": "2026-12-03T14:00:00+08:00"
+      "last_forecast_time": "2026-12-04T14:47:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1120,37 +1120,37 @@
       "dimension": "station_tide",
       "entity": "C4S02|滿潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 71,
-      "mae_height_m": 0.091,
+      "matched_event_count": 72,
+      "mae_height_m": 0.09,
       "median_absolute_height_error_m": 0.1,
-      "mae_timing_minutes": 17.7,
-      "median_absolute_timing_error_minutes": 16.0,
+      "mae_timing_minutes": 17.6,
+      "median_absolute_timing_error_minutes": 15.5,
       "first_forecast_time": "2026-11-10T18:09:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:47:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4S02|滿潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1265,
-      "mae_height_m": 0.056,
+      "matched_event_count": 1304,
+      "mae_height_m": 0.054,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 17.9,
-      "median_absolute_timing_error_minutes": 18.0,
+      "mae_timing_minutes": 17.8,
+      "median_absolute_timing_error_minutes": 16.0,
       "first_forecast_time": "2026-11-11T07:28:00+08:00",
-      "last_forecast_time": "2026-12-04T02:41:00+08:00"
+      "last_forecast_time": "2026-12-04T14:47:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4T01|乾潮",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 14,
+      "matched_event_count": 15,
       "mae_height_m": 0.033,
       "median_absolute_height_error_m": 0.03,
-      "mae_timing_minutes": 19.4,
+      "mae_timing_minutes": 20.3,
       "median_absolute_timing_error_minutes": 17.0,
       "first_forecast_time": "2026-11-09T11:43:00+08:00",
-      "last_forecast_time": "2026-12-03T07:36:00+08:00"
+      "last_forecast_time": "2026-12-04T08:33:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1180,25 +1180,25 @@
       "dimension": "station_tide",
       "entity": "C4T01|乾潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 69,
+      "matched_event_count": 70,
       "mae_height_m": 0.063,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 14.4,
+      "mae_timing_minutes": 14.7,
       "median_absolute_timing_error_minutes": 12.0,
       "first_forecast_time": "2026-11-10T12:12:00+08:00",
-      "last_forecast_time": "2026-12-03T07:36:00+08:00"
+      "last_forecast_time": "2026-12-04T08:33:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4T01|乾潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1238,
+      "matched_event_count": 1277,
       "mae_height_m": 0.034,
       "median_absolute_height_error_m": 0.03,
-      "mae_timing_minutes": 19.3,
-      "median_absolute_timing_error_minutes": 18.0,
+      "mae_timing_minutes": 19.7,
+      "median_absolute_timing_error_minutes": 19.0,
       "first_forecast_time": "2026-11-11T12:42:00+08:00",
-      "last_forecast_time": "2026-12-03T20:41:00+08:00"
+      "last_forecast_time": "2026-12-04T08:33:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1216,13 +1216,13 @@
       "dimension": "station_tide",
       "entity": "C4T01|滿潮",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 14,
-      "mae_height_m": 0.029,
+      "matched_event_count": 15,
+      "mae_height_m": 0.028,
       "median_absolute_height_error_m": 0.02,
-      "mae_timing_minutes": 19.2,
+      "mae_timing_minutes": 18.5,
       "median_absolute_timing_error_minutes": 19.0,
       "first_forecast_time": "2026-11-09T17:41:00+08:00",
-      "last_forecast_time": "2026-11-30T22:39:00+08:00"
+      "last_forecast_time": "2026-12-04T14:52:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1240,37 +1240,37 @@
       "dimension": "station_tide",
       "entity": "C4T01|滿潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 71,
-      "mae_height_m": 0.066,
+      "matched_event_count": 72,
+      "mae_height_m": 0.065,
       "median_absolute_height_error_m": 0.06,
-      "mae_timing_minutes": 17.2,
-      "median_absolute_timing_error_minutes": 18.0,
+      "mae_timing_minutes": 17.1,
+      "median_absolute_timing_error_minutes": 17.5,
       "first_forecast_time": "2026-11-10T18:09:00+08:00",
-      "last_forecast_time": "2026-12-04T02:58:00+08:00"
+      "last_forecast_time": "2026-12-04T14:52:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4T01|滿潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1265,
-      "mae_height_m": 0.038,
+      "matched_event_count": 1304,
+      "mae_height_m": 0.037,
       "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 17.4,
+      "mae_timing_minutes": 17.1,
       "median_absolute_timing_error_minutes": 18.0,
       "first_forecast_time": "2026-11-11T07:33:00+08:00",
-      "last_forecast_time": "2026-12-04T02:58:00+08:00"
+      "last_forecast_time": "2026-12-04T14:52:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4U01|乾潮",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 15,
+      "matched_event_count": 16,
       "mae_height_m": 0.039,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 19.3,
-      "median_absolute_timing_error_minutes": 26.0,
+      "mae_timing_minutes": 19.6,
+      "median_absolute_timing_error_minutes": 24.5,
       "first_forecast_time": "2026-11-09T11:30:00+08:00",
-      "last_forecast_time": "2026-12-03T07:31:00+08:00"
+      "last_forecast_time": "2026-12-04T08:23:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1300,25 +1300,25 @@
       "dimension": "station_tide",
       "entity": "C4U01|乾潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 76,
+      "matched_event_count": 77,
       "mae_height_m": 0.055,
       "median_absolute_height_error_m": 0.06,
-      "mae_timing_minutes": 15.2,
+      "mae_timing_minutes": 15.3,
       "median_absolute_timing_error_minutes": 13.0,
       "first_forecast_time": "2026-11-10T11:59:00+08:00",
-      "last_forecast_time": "2026-12-03T07:31:00+08:00"
+      "last_forecast_time": "2026-12-04T08:23:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4U01|乾潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1231,
+      "matched_event_count": 1270,
       "mae_height_m": 0.038,
       "median_absolute_height_error_m": 0.03,
-      "mae_timing_minutes": 18.9,
+      "mae_timing_minutes": 19.0,
       "median_absolute_timing_error_minutes": 20.0,
       "first_forecast_time": "2026-11-11T12:26:00+08:00",
-      "last_forecast_time": "2026-12-03T20:40:00+08:00"
+      "last_forecast_time": "2026-12-04T08:23:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1336,13 +1336,13 @@
       "dimension": "station_tide",
       "entity": "C4U01|滿潮",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 14,
-      "mae_height_m": 0.03,
-      "median_absolute_height_error_m": 0.015,
-      "mae_timing_minutes": 20.3,
-      "median_absolute_timing_error_minutes": 23.5,
+      "matched_event_count": 15,
+      "mae_height_m": 0.035,
+      "median_absolute_height_error_m": 0.02,
+      "mae_timing_minutes": 20.0,
+      "median_absolute_timing_error_minutes": 22.0,
       "first_forecast_time": "2026-11-09T17:25:00+08:00",
-      "last_forecast_time": "2026-11-30T22:18:00+08:00"
+      "last_forecast_time": "2026-12-04T14:44:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1360,37 +1360,37 @@
       "dimension": "station_tide",
       "entity": "C4U01|滿潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 71,
-      "mae_height_m": 0.065,
+      "matched_event_count": 72,
+      "mae_height_m": 0.066,
       "median_absolute_height_error_m": 0.06,
       "mae_timing_minutes": 17.3,
-      "median_absolute_timing_error_minutes": 14.0,
+      "median_absolute_timing_error_minutes": 14.5,
       "first_forecast_time": "2026-11-10T17:53:00+08:00",
-      "last_forecast_time": "2026-12-04T02:43:00+08:00"
+      "last_forecast_time": "2026-12-04T14:44:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4U01|滿潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1265,
-      "mae_height_m": 0.049,
-      "median_absolute_height_error_m": 0.03,
-      "mae_timing_minutes": 18.4,
-      "median_absolute_timing_error_minutes": 18.0,
+      "matched_event_count": 1304,
+      "mae_height_m": 0.051,
+      "median_absolute_height_error_m": 0.04,
+      "mae_timing_minutes": 18.3,
+      "median_absolute_timing_error_minutes": 17.0,
       "first_forecast_time": "2026-11-11T07:29:00+08:00",
-      "last_forecast_time": "2026-12-04T02:43:00+08:00"
+      "last_forecast_time": "2026-12-04T14:44:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4U02|乾潮",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 15,
-      "mae_height_m": 0.045,
+      "matched_event_count": 16,
+      "mae_height_m": 0.049,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 15.2,
+      "mae_timing_minutes": 14.7,
       "median_absolute_timing_error_minutes": 5.0,
       "first_forecast_time": "2026-11-09T12:05:00+08:00",
-      "last_forecast_time": "2026-12-03T07:55:00+08:00"
+      "last_forecast_time": "2026-12-04T08:53:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1420,25 +1420,25 @@
       "dimension": "station_tide",
       "entity": "C4U02|乾潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 66,
-      "mae_height_m": 0.055,
+      "matched_event_count": 67,
+      "mae_height_m": 0.056,
       "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 20.2,
+      "mae_timing_minutes": 20.0,
       "median_absolute_timing_error_minutes": 23.0,
       "first_forecast_time": "2026-11-10T12:34:00+08:00",
-      "last_forecast_time": "2026-12-03T07:55:00+08:00"
+      "last_forecast_time": "2026-12-04T08:53:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4U02|乾潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1245,
-      "mae_height_m": 0.055,
-      "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 17.7,
-      "median_absolute_timing_error_minutes": 11.0,
+      "matched_event_count": 1284,
+      "mae_height_m": 0.056,
+      "median_absolute_height_error_m": 0.05,
+      "mae_timing_minutes": 17.3,
+      "median_absolute_timing_error_minutes": 10.0,
       "first_forecast_time": "2026-11-11T13:02:00+08:00",
-      "last_forecast_time": "2026-12-03T21:16:00+08:00"
+      "last_forecast_time": "2026-12-04T08:53:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1456,13 +1456,13 @@
       "dimension": "station_tide",
       "entity": "C4U02|滿潮",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 14,
-      "mae_height_m": 0.039,
+      "matched_event_count": 15,
+      "mae_height_m": 0.042,
       "median_absolute_height_error_m": 0.03,
-      "mae_timing_minutes": 17.6,
-      "median_absolute_timing_error_minutes": 12.5,
+      "mae_timing_minutes": 16.9,
+      "median_absolute_timing_error_minutes": 11.0,
       "first_forecast_time": "2026-11-09T17:49:00+08:00",
-      "last_forecast_time": "2026-11-30T22:45:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "station_tide",
@@ -1480,37 +1480,37 @@
       "dimension": "station_tide",
       "entity": "C4U02|滿潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 79,
+      "matched_event_count": 80,
       "mae_height_m": 0.086,
       "median_absolute_height_error_m": 0.08,
-      "mae_timing_minutes": 17.3,
+      "mae_timing_minutes": 17.2,
       "median_absolute_timing_error_minutes": 16.0,
       "first_forecast_time": "2026-11-10T07:29:00+08:00",
-      "last_forecast_time": "2026-12-04T03:18:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "station_tide",
       "entity": "C4U02|滿潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 1265,
+      "matched_event_count": 1304,
       "mae_height_m": 0.064,
       "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 18.4,
+      "mae_timing_minutes": 18.1,
       "median_absolute_timing_error_minutes": 15.0,
       "first_forecast_time": "2026-11-11T08:08:00+08:00",
-      "last_forecast_time": "2026-12-04T03:18:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "tide_type",
       "entity": "乾潮",
       "lead_time_bucket": "00-06h",
-      "matched_event_count": 88,
-      "mae_height_m": 0.07,
-      "median_absolute_height_error_m": 0.055,
-      "mae_timing_minutes": 18.1,
+      "matched_event_count": 94,
+      "mae_height_m": 0.069,
+      "median_absolute_height_error_m": 0.05,
+      "mae_timing_minutes": 18.2,
       "median_absolute_timing_error_minutes": 18.0,
       "first_forecast_time": "2026-11-09T11:22:00+08:00",
-      "last_forecast_time": "2026-12-03T07:55:00+08:00"
+      "last_forecast_time": "2026-12-04T08:53:00+08:00"
     },
     {
       "dimension": "tide_type",
@@ -1540,25 +1540,25 @@
       "dimension": "tide_type",
       "entity": "乾潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 429,
+      "matched_event_count": 435,
       "mae_height_m": 0.091,
       "median_absolute_height_error_m": 0.08,
       "mae_timing_minutes": 16.3,
       "median_absolute_timing_error_minutes": 17.0,
       "first_forecast_time": "2026-11-10T11:54:00+08:00",
-      "last_forecast_time": "2026-12-03T07:55:00+08:00"
+      "last_forecast_time": "2026-12-04T08:53:00+08:00"
     },
     {
       "dimension": "tide_type",
       "entity": "乾潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 7417,
+      "matched_event_count": 7651,
       "mae_height_m": 0.063,
       "median_absolute_height_error_m": 0.06,
       "mae_timing_minutes": 18.6,
       "median_absolute_timing_error_minutes": 18.0,
       "first_forecast_time": "2026-11-11T12:26:00+08:00",
-      "last_forecast_time": "2026-12-03T21:16:00+08:00"
+      "last_forecast_time": "2026-12-04T08:53:00+08:00"
     },
     {
       "dimension": "tide_type",
@@ -1576,13 +1576,13 @@
       "dimension": "tide_type",
       "entity": "滿潮",
       "lead_time_bucket": "06-12h",
-      "matched_event_count": 86,
-      "mae_height_m": 0.056,
+      "matched_event_count": 92,
+      "mae_height_m": 0.057,
       "median_absolute_height_error_m": 0.04,
-      "mae_timing_minutes": 20.0,
+      "mae_timing_minutes": 19.6,
       "median_absolute_timing_error_minutes": 20.0,
       "first_forecast_time": "2026-11-09T17:22:00+08:00",
-      "last_forecast_time": "2026-12-03T14:00:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "tide_type",
@@ -1600,25 +1600,25 @@
       "dimension": "tide_type",
       "entity": "滿潮",
       "lead_time_bucket": "24-48h",
-      "matched_event_count": 436,
+      "matched_event_count": 442,
       "mae_height_m": 0.081,
       "median_absolute_height_error_m": 0.08,
       "mae_timing_minutes": 18.3,
       "median_absolute_timing_error_minutes": 16.0,
       "first_forecast_time": "2026-11-10T07:29:00+08:00",
-      "last_forecast_time": "2026-12-04T03:18:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     },
     {
       "dimension": "tide_type",
       "entity": "滿潮",
       "lead_time_bucket": "48h+",
-      "matched_event_count": 7587,
+      "matched_event_count": 7821,
       "mae_height_m": 0.062,
       "median_absolute_height_error_m": 0.05,
-      "mae_timing_minutes": 17.6,
+      "mae_timing_minutes": 17.5,
       "median_absolute_timing_error_minutes": 16.0,
       "first_forecast_time": "2026-11-11T07:11:00+08:00",
-      "last_forecast_time": "2026-12-04T03:18:00+08:00"
+      "last_forecast_time": "2026-12-04T15:08:00+08:00"
     }
   ],
   "limitations": [

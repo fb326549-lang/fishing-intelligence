@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "CWA",
   "data_kind": "regional_in_situ_observations",
-  "generated_at": "2026-12-04T10:16:42.783344+00:00",
+  "generated_at": "2026-12-04T11:28:09Z",
   "region_order": [
     "yilan_suao",
     "hualien_north",
@@ -17,17 +17,17 @@
       "observed_48h": {
         "data_kind": "observed",
         "temporal_scope": "rolling_48_hour",
-        "latest_observation_time": "2026-12-04T17:00:00+08:00",
+        "latest_observation_time": "2026-12-04T18:00:00+08:00",
         "mapped_station_count": 5,
         "stations_with_observations": 3,
         "latest_values": {
-          "wave_height_m": 1.3,
-          "wave_period_s": 5.7,
+          "wave_height_m": 1.1,
+          "wave_period_s": 5.3,
           "wave_direction_deg": 112.0,
           "sea_temperature_c": 22.95,
-          "tide_height_m": 0.325,
-          "wind_speed_ms": 7.3,
-          "wind_direction_deg": 159.5,
+          "tide_height_m": 0.13,
+          "wind_speed_ms": 7.0,
+          "wind_direction_deg": 132.5,
           "current_direction_deg": null,
           "current_speed_ms": null,
           "current_speed_knots": null
@@ -246,20 +246,20 @@
       "observed_48h": {
         "data_kind": "observed",
         "temporal_scope": "rolling_48_hour",
-        "latest_observation_time": "2026-12-04T17:00:00+08:00",
+        "latest_observation_time": "2026-12-04T18:00:00+08:00",
         "mapped_station_count": 3,
         "stations_with_observations": 2,
         "latest_values": {
           "wave_height_m": 1.0,
-          "wave_period_s": 6.2,
+          "wave_period_s": 6.0,
           "wave_direction_deg": 90.0,
           "sea_temperature_c": 25.5,
-          "tide_height_m": 0.32,
-          "wind_speed_ms": 3.05,
-          "wind_direction_deg": 162.0,
-          "current_direction_deg": 238.0,
-          "current_speed_ms": 0.09,
-          "current_speed_knots": 0.17
+          "tide_height_m": 0.12,
+          "wind_speed_ms": 3.75,
+          "wind_direction_deg": 193.0,
+          "current_direction_deg": 266.0,
+          "current_speed_ms": 0.08,
+          "current_speed_knots": 0.16
         },
         "variable_coverage": {
           "wave_height_m": {
@@ -682,7 +682,7 @@
       "observed_48h": {
         "data_kind": "observed",
         "temporal_scope": "rolling_48_hour",
-        "latest_observation_time": "2026-12-04T17:00:00+08:00",
+        "latest_observation_time": "2026-12-04T18:00:00+08:00",
         "mapped_station_count": 2,
         "stations_with_observations": 2,
         "latest_values": {
@@ -690,9 +690,9 @@
           "wave_period_s": null,
           "wave_direction_deg": null,
           "sea_temperature_c": null,
-          "tide_height_m": 0.35,
-          "wind_speed_ms": null,
-          "wind_direction_deg": null,
+          "tide_height_m": 0.12,
+          "wind_speed_ms": 2.4,
+          "wind_direction_deg": 226.0,
           "current_direction_deg": null,
           "current_speed_ms": null,
           "current_speed_knots": null
@@ -748,18 +748,18 @@
             "unit": "m/s",
             "eligible_stations": 1,
             "coverage_denominator_basis": "currently_active_stations_advertising_element",
-            "stations_with_data_latest_time": 0,
-            "coverage_ratio": 0.0,
-            "status": "not_reported"
+            "stations_with_data_latest_time": 1,
+            "coverage_ratio": 1.0,
+            "status": "available"
           },
           "wind_direction_deg": {
             "label": "風向",
             "unit": "degree",
             "eligible_stations": 1,
             "coverage_denominator_basis": "currently_active_stations_advertising_element",
-            "stations_with_data_latest_time": 0,
-            "coverage_ratio": 0.0,
-            "status": "not_reported"
+            "stations_with_data_latest_time": 1,
+            "coverage_ratio": 1.0,
+            "status": "available"
           },
           "current_direction_deg": {
             "label": "海流方向",
@@ -911,7 +911,7 @@
       "observed_48h": {
         "data_kind": "observed",
         "temporal_scope": "rolling_48_hour",
-        "latest_observation_time": "2026-12-04T17:00:00+08:00",
+        "latest_observation_time": "2026-12-04T18:00:00+08:00",
         "mapped_station_count": 3,
         "stations_with_observations": 3,
         "latest_values": {
@@ -919,9 +919,9 @@
           "wave_period_s": null,
           "wave_direction_deg": null,
           "sea_temperature_c": 25.8,
-          "tide_height_m": 0.395,
-          "wind_speed_ms": 0.9,
-          "wind_direction_deg": 58.0,
+          "tide_height_m": 0.185,
+          "wind_speed_ms": null,
+          "wind_direction_deg": 304.0,
           "current_direction_deg": null,
           "current_speed_ms": null,
           "current_speed_knots": null
@@ -977,9 +977,9 @@
             "unit": "m/s",
             "eligible_stations": 1,
             "coverage_denominator_basis": "currently_active_stations_advertising_element",
-            "stations_with_data_latest_time": 1,
-            "coverage_ratio": 1.0,
-            "status": "available"
+            "stations_with_data_latest_time": 0,
+            "coverage_ratio": 0.0,
+            "status": "not_reported"
           },
           "wind_direction_deg": {
             "label": "風向",
@@ -1140,20 +1140,20 @@
       "observed_48h": {
         "data_kind": "observed",
         "temporal_scope": "rolling_48_hour",
-        "latest_observation_time": "2026-12-04T17:00:00+08:00",
+        "latest_observation_time": "2026-12-04T18:00:00+08:00",
         "mapped_station_count": 3,
         "stations_with_observations": 2,
         "latest_values": {
           "wave_height_m": 1.5,
-          "wave_period_s": 6.0,
-          "wave_direction_deg": 123.0,
-          "sea_temperature_c": 25.7,
-          "tide_height_m": 0.42,
-          "wind_speed_ms": 5.0,
-          "wind_direction_deg": 52.0,
-          "current_direction_deg": 239.0,
-          "current_speed_ms": 0.35,
-          "current_speed_knots": 0.68
+          "wave_period_s": 6.1,
+          "wave_direction_deg": 112.0,
+          "sea_temperature_c": 25.6,
+          "tide_height_m": 0.23,
+          "wind_speed_ms": 4.0,
+          "wind_direction_deg": 70.0,
+          "current_direction_deg": 251.0,
+          "current_speed_ms": 0.38,
+          "current_speed_knots": 0.74
         },
         "variable_coverage": {
           "wave_height_m": {
