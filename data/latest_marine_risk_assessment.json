@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "source": "CWA",
   "analysis_kind": "observed_marine_exposure_screening",
-  "generated_at": "2026-12-20T00:00:36.887259+00:00",
-  "source_snapshot_generated_at": "2026-12-20T00:00:36.861586+00:00",
+  "generated_at": "2026-12-20T04:17:17.818968+00:00",
+  "source_snapshot_generated_at": "2026-12-20T04:17:17.784104+00:00",
   "stale_after_minutes": 180,
   "threshold_policy": {
     "type": "internal_screening_only",
@@ -50,11 +50,11 @@
       "region_id": "yilan_suao",
       "region_name": "宜蘭、蘇澳",
       "state": "assessed",
-      "exposure_level": "high",
-      "exposure_label": "高",
+      "exposure_level": "very_high",
+      "exposure_label": "極高",
       "freshness": "fresh",
-      "latest_observation_time": "2026-12-20T07:00:00+08:00",
-      "observation_age_minutes": 60.6,
+      "latest_observation_time": "2026-12-20T11:00:00+08:00",
+      "observation_age_minutes": 77.3,
       "stale_after_minutes": 180,
       "station_count": 4,
       "mapped_station_count": 5,
@@ -62,27 +62,27 @@
       "factors": [
         {
           "factor": "wave_height_m",
-          "value": 2.2,
+          "value": 2.8,
           "unit": "m",
-          "level": "high",
-          "label": "高",
+          "level": "very_high",
+          "label": "極高",
           "basis": "internal_screening_band_not_official_warning"
         },
         {
           "factor": "wind_speed_ms",
-          "value": 8.05,
+          "value": 6.15,
           "unit": "m/s",
-          "level": "high",
-          "label": "高",
+          "level": "moderate",
+          "label": "中",
           "basis": "internal_screening_band_not_official_warning"
         }
       ],
       "other_observations": {
-        "wave_period_s": 6.5,
-        "tide_height_m": -0.035,
+        "wave_period_s": 7.3,
+        "tide_height_m": 0.15,
         "current_speed_ms": null,
-        "wave_direction_deg": 45.0,
-        "wind_direction_deg": 337.0
+        "wave_direction_deg": 33.0,
+        "wind_direction_deg": 328.0
       },
       "historical_window": {
         "latest_observation_time": "2026-12-19T23:00:00+08:00",
@@ -118,8 +118,8 @@
       "exposure_level": "very_high",
       "exposure_label": "極高",
       "freshness": "fresh",
-      "latest_observation_time": "2026-12-20T07:00:00+08:00",
-      "observation_age_minutes": 60.6,
+      "latest_observation_time": "2026-12-20T11:00:00+08:00",
+      "observation_age_minutes": 77.3,
       "stale_after_minutes": 180,
       "station_count": 2,
       "mapped_station_count": 3,
@@ -127,7 +127,7 @@
       "factors": [
         {
           "factor": "wave_height_m",
-          "value": 3.4,
+          "value": 4.0,
           "unit": "m",
           "level": "very_high",
           "label": "極高",
@@ -135,19 +135,19 @@
         },
         {
           "factor": "wind_speed_ms",
-          "value": 9.05,
+          "value": 11.5,
           "unit": "m/s",
-          "level": "high",
-          "label": "高",
+          "level": "very_high",
+          "label": "極高",
           "basis": "internal_screening_band_not_official_warning"
         }
       ],
       "other_observations": {
-        "wave_period_s": 7.0,
-        "tide_height_m": 0.01,
-        "current_speed_ms": 0.06,
-        "wave_direction_deg": 45.0,
-        "wind_direction_deg": 44.5
+        "wave_period_s": 7.6,
+        "tide_height_m": 0.24,
+        "current_speed_ms": 0.1,
+        "wave_direction_deg": 22.0,
+        "wind_direction_deg": 66.5
       },
       "historical_window": {
         "latest_observation_time": "2026-12-19T23:00:00+08:00",
@@ -220,8 +220,8 @@
       "exposure_level": "unknown",
       "exposure_label": "無法判定",
       "freshness": "fresh",
-      "latest_observation_time": "2026-12-20T07:00:00+08:00",
-      "observation_age_minutes": 60.6,
+      "latest_observation_time": "2026-12-20T11:00:00+08:00",
+      "observation_age_minutes": 77.3,
       "stale_after_minutes": 180,
       "station_count": 2,
       "mapped_station_count": 2,
@@ -229,7 +229,7 @@
       "factors": [
         {
           "factor": "wind_speed_ms",
-          "value": 11.1,
+          "value": 12.8,
           "unit": "m/s",
           "level": "very_high",
           "label": "極高",
@@ -238,10 +238,10 @@
       ],
       "other_observations": {
         "wave_period_s": null,
-        "tide_height_m": 0.11,
+        "tide_height_m": 0.41,
         "current_speed_ms": null,
         "wave_direction_deg": null,
-        "wind_direction_deg": 28.0
+        "wind_direction_deg": 32.0
       },
       "historical_window": {
         "latest_observation_time": "2026-12-19T23:00:00+08:00",
@@ -277,8 +277,8 @@
       "exposure_level": "unknown",
       "exposure_label": "無法判定",
       "freshness": "fresh",
-      "latest_observation_time": "2026-12-20T07:00:00+08:00",
-      "observation_age_minutes": 60.6,
+      "latest_observation_time": "2026-12-20T11:00:00+08:00",
+      "observation_age_minutes": 77.3,
       "stale_after_minutes": 180,
       "station_count": 3,
       "mapped_station_count": 3,
@@ -286,19 +286,19 @@
       "factors": [
         {
           "factor": "wind_speed_ms",
-          "value": 9.6,
+          "value": 5.6,
           "unit": "m/s",
-          "level": "high",
-          "label": "高",
+          "level": "moderate",
+          "label": "中",
           "basis": "internal_screening_band_not_official_warning"
         }
       ],
       "other_observations": {
         "wave_period_s": null,
-        "tide_height_m": 0.03,
+        "tide_height_m": 0.285,
         "current_speed_ms": null,
         "wave_direction_deg": null,
-        "wind_direction_deg": 344.0
+        "wind_direction_deg": 345.0
       },
       "historical_window": {
         "latest_observation_time": "2026-12-19T23:00:00+08:00",
@@ -334,8 +334,8 @@
       "exposure_level": "very_high",
       "exposure_label": "極高",
       "freshness": "fresh",
-      "latest_observation_time": "2026-12-20T07:00:00+08:00",
-      "observation_age_minutes": 60.6,
+      "latest_observation_time": "2026-12-20T11:00:00+08:00",
+      "observation_age_minutes": 77.3,
       "stale_after_minutes": 180,
       "station_count": 2,
       "mapped_station_count": 3,
@@ -343,7 +343,7 @@
       "factors": [
         {
           "factor": "wave_height_m",
-          "value": 2.9,
+          "value": 3.5,
           "unit": "m",
           "level": "very_high",
           "label": "極高",
@@ -351,7 +351,7 @@
         },
         {
           "factor": "wind_speed_ms",
-          "value": 13.6,
+          "value": 12.7,
           "unit": "m/s",
           "level": "very_high",
           "label": "極高",
@@ -359,11 +359,11 @@
         }
       ],
       "other_observations": {
-        "wave_period_s": 6.9,
-        "tide_height_m": 0.02,
-        "current_speed_ms": 0.47,
-        "wave_direction_deg": 56.0,
-        "wind_direction_deg": 38.0
+        "wave_period_s": 7.3,
+        "tide_height_m": 0.26,
+        "current_speed_ms": 0.37,
+        "wave_direction_deg": 67.0,
+        "wind_direction_deg": 31.0
       },
       "historical_window": {
         "latest_observation_time": "2026-12-19T23:00:00+08:00",
