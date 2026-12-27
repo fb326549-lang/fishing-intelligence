@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "CWA_OPENDATA",
   "data_kind": "observations_not_forecast",
-  "generated_at": "2026-12-26T22:34:24.995687+00:00",
+  "generated_at": "2026-12-27T01:54:28.377237+00:00",
   "dataset_status": {
     "O-B0075-001": {
       "status": "ok",
@@ -180,14 +180,14 @@
           "latitude": 24.8686,
           "longitude": 121.8396,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
-              "TideHeight": "-0.36",
+              "TideHeight": "0.42",
               "TideLevel": "漲潮",
-              "SeaTemperature": "18.8",
+              "SeaTemperature": "20.9",
               "Temperature": "None",
-              "StationPressure": "1027.0",
+              "StationPressure": "1028.2",
               "PrimaryAnemometer": {
                 "WindSpeed": "None",
                 "WindScale": "None",
@@ -198,11 +198,11 @@
               }
             },
             "flattened": {
-              "TideHeight": "-0.36",
+              "TideHeight": "0.42",
               "TideLevel": "漲潮",
-              "SeaTemperature": "18.8",
+              "SeaTemperature": "20.9",
               "Temperature": null,
-              "StationPressure": "1027.0",
+              "StationPressure": "1028.2",
               "PrimaryAnemometer.WindSpeed": null,
               "PrimaryAnemometer.WindScale": null,
               "PrimaryAnemometer.WindDirection": null,
@@ -214,7 +214,7 @@
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         },
         {
@@ -225,41 +225,41 @@
           "latitude": 24.5925,
           "longitude": 121.8658,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
-              "TideHeight": "-0.16",
+              "TideHeight": "0.44",
               "TideLevel": "漲潮",
-              "SeaTemperature": "21.7",
+              "SeaTemperature": "21.4",
               "Temperature": "None",
-              "StationPressure": "1027.5",
+              "StationPressure": "1028.7",
               "PrimaryAnemometer": {
-                "WindSpeed": "5.5",
+                "WindSpeed": "5.6",
                 "WindScale": "4",
-                "WindDirection": "324.0",
-                "WindDirectionDescription": "NW",
-                "MaximumWindSpeed": "9.0",
-                "MaximumWindScale": "5"
+                "WindDirection": "5.0",
+                "WindDirectionDescription": "N",
+                "MaximumWindSpeed": "7.8",
+                "MaximumWindScale": "4"
               }
             },
             "flattened": {
-              "TideHeight": "-0.16",
+              "TideHeight": "0.44",
               "TideLevel": "漲潮",
-              "SeaTemperature": "21.7",
+              "SeaTemperature": "21.4",
               "Temperature": null,
-              "StationPressure": "1027.5",
-              "PrimaryAnemometer.WindSpeed": "5.5",
+              "StationPressure": "1028.7",
+              "PrimaryAnemometer.WindSpeed": "5.6",
               "PrimaryAnemometer.WindScale": "4",
-              "PrimaryAnemometer.WindDirection": "324.0",
-              "PrimaryAnemometer.WindDirectionDescription": "NW",
-              "PrimaryAnemometer.MaximumWindSpeed": "9.0",
-              "PrimaryAnemometer.MaximumWindScale": "5"
+              "PrimaryAnemometer.WindDirection": "5.0",
+              "PrimaryAnemometer.WindDirectionDescription": "N",
+              "PrimaryAnemometer.MaximumWindSpeed": "7.8",
+              "PrimaryAnemometer.MaximumWindScale": "4"
             }
           },
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         },
         {
@@ -270,81 +270,8 @@
           "latitude": 24.6247,
           "longitude": 121.8758,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
-            "weather_elements": {
-              "TideHeight": "None",
-              "TideLevel": "-",
-              "WaveHeight": "2.1",
-              "WaveDirection": "56.0",
-              "WaveDirectionDescription": "NE",
-              "WavePeriod": "6.8",
-              "SeaTemperature": "None",
-              "Temperature": "11.3",
-              "StationPressure": "1028.3",
-              "PrimaryAnemometer": {
-                "WindSpeed": "7.8",
-                "WindScale": "4",
-                "WindDirection": "325.0",
-                "WindDirectionDescription": "NW",
-                "MaximumWindSpeed": "13.3",
-                "MaximumWindScale": "6"
-              },
-              "SeaCurrents": {
-                "Layer": [
-                  {
-                    "LayerNumber": "1",
-                    "CurrentDirection": "None",
-                    "CurrentDirectionDescription": "None",
-                    "CurrentSpeed": "None",
-                    "CurrentSpeedInKnots": "None"
-                  }
-                ]
-              }
-            },
-            "flattened": {
-              "TideHeight": null,
-              "TideLevel": null,
-              "WaveHeight": "2.1",
-              "WaveDirection": "56.0",
-              "WaveDirectionDescription": "NE",
-              "WavePeriod": "6.8",
-              "SeaTemperature": null,
-              "Temperature": "11.3",
-              "StationPressure": "1028.3",
-              "PrimaryAnemometer.WindSpeed": "7.8",
-              "PrimaryAnemometer.WindScale": "4",
-              "PrimaryAnemometer.WindDirection": "325.0",
-              "PrimaryAnemometer.WindDirectionDescription": "NW",
-              "PrimaryAnemometer.MaximumWindSpeed": "13.3",
-              "PrimaryAnemometer.MaximumWindScale": "6",
-              "SeaCurrents.Layer": [
-                {
-                  "LayerNumber": "1",
-                  "CurrentDirection": "None",
-                  "CurrentDirectionDescription": "None",
-                  "CurrentSpeed": "None",
-                  "CurrentSpeedInKnots": "None"
-                }
-              ]
-            }
-          },
-          "observations_48h": 49,
-          "observations_30d": 721,
-          "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
-          "status": "fresh"
-        },
-        {
-          "station_id": "OAC005",
-          "station_name": "蜜月灣浮標",
-          "station_type": "marine_buoy",
-          "county": "宜蘭縣",
-          "latitude": 24.9488,
-          "longitude": 121.9291,
-          "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
               "TideHeight": "None",
               "TideLevel": "-",
@@ -405,7 +332,80 @@
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
+          "status": "fresh"
+        },
+        {
+          "station_id": "OAC005",
+          "station_name": "蜜月灣浮標",
+          "station_type": "marine_buoy",
+          "county": "宜蘭縣",
+          "latitude": 24.9488,
+          "longitude": 121.9291,
+          "latest_observation": {
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
+            "weather_elements": {
+              "TideHeight": "None",
+              "TideLevel": "-",
+              "WaveHeight": "None",
+              "WaveDirection": "None",
+              "WaveDirectionDescription": "None",
+              "WavePeriod": "None",
+              "SeaTemperature": "None",
+              "Temperature": "None",
+              "StationPressure": "None",
+              "PrimaryAnemometer": {
+                "WindSpeed": "None",
+                "WindScale": "None",
+                "WindDirection": "None",
+                "WindDirectionDescription": "None",
+                "MaximumWindSpeed": "None",
+                "MaximumWindScale": "None"
+              },
+              "SeaCurrents": {
+                "Layer": [
+                  {
+                    "LayerNumber": "1",
+                    "CurrentDirection": "None",
+                    "CurrentDirectionDescription": "None",
+                    "CurrentSpeed": "None",
+                    "CurrentSpeedInKnots": "None"
+                  }
+                ]
+              }
+            },
+            "flattened": {
+              "TideHeight": null,
+              "TideLevel": null,
+              "WaveHeight": null,
+              "WaveDirection": null,
+              "WaveDirectionDescription": null,
+              "WavePeriod": null,
+              "SeaTemperature": null,
+              "Temperature": null,
+              "StationPressure": null,
+              "PrimaryAnemometer.WindSpeed": null,
+              "PrimaryAnemometer.WindScale": null,
+              "PrimaryAnemometer.WindDirection": null,
+              "PrimaryAnemometer.WindDirectionDescription": null,
+              "PrimaryAnemometer.MaximumWindSpeed": null,
+              "PrimaryAnemometer.MaximumWindScale": null,
+              "SeaCurrents.Layer": [
+                {
+                  "LayerNumber": "1",
+                  "CurrentDirection": "None",
+                  "CurrentDirectionDescription": "None",
+                  "CurrentSpeed": "None",
+                  "CurrentSpeedInKnots": "None"
+                }
+              ]
+            }
+          },
+          "observations_48h": 49,
+          "observations_30d": 721,
+          "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         }
       ]
@@ -426,41 +426,41 @@
           "latitude": 23.9806,
           "longitude": 121.6236,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
-              "TideHeight": "0.03",
-              "TideLevel": "漲潮",
+              "TideHeight": "0.64",
+              "TideLevel": "退潮",
               "SeaTemperature": "21.7",
               "Temperature": "None",
-              "StationPressure": "1025.4",
+              "StationPressure": "1027.3",
               "PrimaryAnemometer": {
-                "WindSpeed": "3.9",
-                "WindScale": "3",
-                "WindDirection": "44.0",
+                "WindSpeed": "2.1",
+                "WindScale": "2",
+                "WindDirection": "40.0",
                 "WindDirectionDescription": "NE",
-                "MaximumWindSpeed": "9.1",
-                "MaximumWindScale": "5"
+                "MaximumWindSpeed": "3.9",
+                "MaximumWindScale": "3"
               }
             },
             "flattened": {
-              "TideHeight": "0.03",
-              "TideLevel": "漲潮",
+              "TideHeight": "0.64",
+              "TideLevel": "退潮",
               "SeaTemperature": "21.7",
               "Temperature": null,
-              "StationPressure": "1025.4",
-              "PrimaryAnemometer.WindSpeed": "3.9",
-              "PrimaryAnemometer.WindScale": "3",
-              "PrimaryAnemometer.WindDirection": "44.0",
+              "StationPressure": "1027.3",
+              "PrimaryAnemometer.WindSpeed": "2.1",
+              "PrimaryAnemometer.WindScale": "2",
+              "PrimaryAnemometer.WindDirection": "40.0",
               "PrimaryAnemometer.WindDirectionDescription": "NE",
-              "PrimaryAnemometer.MaximumWindSpeed": "9.1",
-              "PrimaryAnemometer.MaximumWindScale": "5"
+              "PrimaryAnemometer.MaximumWindSpeed": "3.9",
+              "PrimaryAnemometer.MaximumWindScale": "3"
             }
           },
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         },
         {
@@ -471,34 +471,34 @@
           "latitude": 24.0314,
           "longitude": 121.6328,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
               "TideHeight": "None",
               "TideLevel": "-",
-              "WaveHeight": "2.8",
-              "WaveDirection": "33.0",
-              "WaveDirectionDescription": "NNE",
-              "WavePeriod": "7.1",
-              "SeaTemperature": "25.8",
-              "Temperature": "15.2",
-              "StationPressure": "1026.8",
+              "WaveHeight": "2.6",
+              "WaveDirection": "45.0",
+              "WaveDirectionDescription": "NE",
+              "WavePeriod": "7.2",
+              "SeaTemperature": "25.6",
+              "Temperature": "13.9",
+              "StationPressure": "1028.4",
               "PrimaryAnemometer": {
-                "WindSpeed": "9.6",
-                "WindScale": "5",
-                "WindDirection": "49.0",
-                "WindDirectionDescription": "NE",
-                "MaximumWindSpeed": "13.2",
-                "MaximumWindScale": "6"
+                "WindSpeed": "3.3",
+                "WindScale": "2",
+                "WindDirection": "13.0",
+                "WindDirectionDescription": "NNE",
+                "MaximumWindSpeed": "9.3",
+                "MaximumWindScale": "5"
               },
               "SeaCurrents": {
                 "Layer": [
                   {
                     "LayerNumber": "1",
-                    "CurrentDirection": "89",
+                    "CurrentDirection": "80",
                     "CurrentDirectionDescription": "E",
-                    "CurrentSpeed": "0.18",
-                    "CurrentSpeedInKnots": "0.35"
+                    "CurrentSpeed": "0.15",
+                    "CurrentSpeedInKnots": "0.29"
                   }
                 ]
               }
@@ -506,26 +506,26 @@
             "flattened": {
               "TideHeight": null,
               "TideLevel": null,
-              "WaveHeight": "2.8",
-              "WaveDirection": "33.0",
-              "WaveDirectionDescription": "NNE",
-              "WavePeriod": "7.1",
-              "SeaTemperature": "25.8",
-              "Temperature": "15.2",
-              "StationPressure": "1026.8",
-              "PrimaryAnemometer.WindSpeed": "9.6",
-              "PrimaryAnemometer.WindScale": "5",
-              "PrimaryAnemometer.WindDirection": "49.0",
-              "PrimaryAnemometer.WindDirectionDescription": "NE",
-              "PrimaryAnemometer.MaximumWindSpeed": "13.2",
-              "PrimaryAnemometer.MaximumWindScale": "6",
+              "WaveHeight": "2.6",
+              "WaveDirection": "45.0",
+              "WaveDirectionDescription": "NE",
+              "WavePeriod": "7.2",
+              "SeaTemperature": "25.6",
+              "Temperature": "13.9",
+              "StationPressure": "1028.4",
+              "PrimaryAnemometer.WindSpeed": "3.3",
+              "PrimaryAnemometer.WindScale": "2",
+              "PrimaryAnemometer.WindDirection": "13.0",
+              "PrimaryAnemometer.WindDirectionDescription": "NNE",
+              "PrimaryAnemometer.MaximumWindSpeed": "9.3",
+              "PrimaryAnemometer.MaximumWindScale": "5",
               "SeaCurrents.Layer": [
                 {
                   "LayerNumber": "1",
-                  "CurrentDirection": "89",
+                  "CurrentDirection": "80",
                   "CurrentDirectionDescription": "E",
-                  "CurrentSpeed": "0.18",
-                  "CurrentSpeedInKnots": "0.35"
+                  "CurrentSpeed": "0.15",
+                  "CurrentSpeedInKnots": "0.29"
                 }
               ]
             }
@@ -533,7 +533,7 @@
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         }
       ]
@@ -563,15 +563,15 @@
           "latitude": 23.4947,
           "longitude": 121.5061,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
               "Temperature": "None",
-              "StationPressure": "1024.9",
+              "StationPressure": "1026.3",
               "PrimaryAnemometer": {
-                "WindSpeed": "6.2",
+                "WindSpeed": "6.0",
                 "WindScale": "4",
-                "WindDirection": "344.0",
+                "WindDirection": "337.0",
                 "WindDirectionDescription": "NNW",
                 "MaximumWindSpeed": "None",
                 "MaximumWindScale": "None"
@@ -579,10 +579,10 @@
             },
             "flattened": {
               "Temperature": null,
-              "StationPressure": "1024.9",
-              "PrimaryAnemometer.WindSpeed": "6.2",
+              "StationPressure": "1026.3",
+              "PrimaryAnemometer.WindSpeed": "6.0",
               "PrimaryAnemometer.WindScale": "4",
-              "PrimaryAnemometer.WindDirection": "344.0",
+              "PrimaryAnemometer.WindDirection": "337.0",
               "PrimaryAnemometer.WindDirectionDescription": "NNW",
               "PrimaryAnemometer.MaximumWindSpeed": null,
               "PrimaryAnemometer.MaximumWindScale": null
@@ -591,7 +591,7 @@
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         },
         {
@@ -602,11 +602,11 @@
           "latitude": 23.4947,
           "longitude": 121.5061,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
-              "TideHeight": "0.22",
-              "TideLevel": "漲潮",
+              "TideHeight": "0.73",
+              "TideLevel": "退潮",
               "SeaTemperature": "None",
               "Temperature": "None",
               "StationPressure": "None",
@@ -620,8 +620,8 @@
               }
             },
             "flattened": {
-              "TideHeight": "0.22",
-              "TideLevel": "漲潮",
+              "TideHeight": "0.73",
+              "TideLevel": "退潮",
               "SeaTemperature": null,
               "Temperature": null,
               "StationPressure": null,
@@ -636,7 +636,7 @@
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         }
       ]
@@ -657,8 +657,8 @@
           "latitude": 23.1325,
           "longitude": 121.4201,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
               "WaveHeight": "None",
               "WaveDirection": "None",
@@ -677,7 +677,7 @@
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         },
         {
@@ -688,41 +688,41 @@
           "latitude": 23.0972,
           "longitude": 121.3799,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
-              "TideHeight": "0.33",
-              "TideLevel": "漲潮",
-              "SeaTemperature": "23.7",
+              "TideHeight": "0.87",
+              "TideLevel": "退潮",
+              "SeaTemperature": "24.2",
               "Temperature": "None",
-              "StationPressure": "1025.2",
+              "StationPressure": "1026.7",
               "PrimaryAnemometer": {
-                "WindSpeed": "3.0",
+                "WindSpeed": "1.8",
                 "WindScale": "2",
-                "WindDirection": "349.0",
-                "WindDirectionDescription": "N",
-                "MaximumWindSpeed": "6.1",
-                "MaximumWindScale": "4"
+                "WindDirection": "14.0",
+                "WindDirectionDescription": "NNE",
+                "MaximumWindSpeed": "8.6",
+                "MaximumWindScale": "5"
               }
             },
             "flattened": {
-              "TideHeight": "0.33",
-              "TideLevel": "漲潮",
-              "SeaTemperature": "23.7",
+              "TideHeight": "0.87",
+              "TideLevel": "退潮",
+              "SeaTemperature": "24.2",
               "Temperature": null,
-              "StationPressure": "1025.2",
-              "PrimaryAnemometer.WindSpeed": "3.0",
+              "StationPressure": "1026.7",
+              "PrimaryAnemometer.WindSpeed": "1.8",
               "PrimaryAnemometer.WindScale": "2",
-              "PrimaryAnemometer.WindDirection": "349.0",
-              "PrimaryAnemometer.WindDirectionDescription": "N",
-              "PrimaryAnemometer.MaximumWindSpeed": "6.1",
-              "PrimaryAnemometer.MaximumWindScale": "4"
+              "PrimaryAnemometer.WindDirection": "14.0",
+              "PrimaryAnemometer.WindDirectionDescription": "NNE",
+              "PrimaryAnemometer.MaximumWindSpeed": "8.6",
+              "PrimaryAnemometer.MaximumWindScale": "5"
             }
           },
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         },
         {
@@ -733,11 +733,11 @@
           "latitude": 23.1589,
           "longitude": 121.4036,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
-              "TideHeight": "0.27",
-              "TideLevel": "漲潮",
+              "TideHeight": "0.75",
+              "TideLevel": "退潮",
               "SeaTemperature": "None",
               "Temperature": "None",
               "StationPressure": "None",
@@ -751,8 +751,8 @@
               }
             },
             "flattened": {
-              "TideHeight": "0.27",
-              "TideLevel": "漲潮",
+              "TideHeight": "0.75",
+              "TideLevel": "退潮",
               "SeaTemperature": null,
               "Temperature": null,
               "StationPressure": null,
@@ -767,7 +767,7 @@
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         }
       ]
@@ -788,10 +788,10 @@
           "latitude": 22.7907,
           "longitude": 121.1921,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
-              "TideHeight": "0.14",
+              "TideHeight": "0.75",
               "TideLevel": "漲潮",
               "SeaTemperature": "None",
               "Temperature": "None",
@@ -806,7 +806,7 @@
               }
             },
             "flattened": {
-              "TideHeight": "0.14",
+              "TideHeight": "0.75",
               "TideLevel": "漲潮",
               "SeaTemperature": null,
               "Temperature": null,
@@ -822,7 +822,7 @@
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         },
         {
@@ -833,22 +833,22 @@
           "latitude": 22.7222,
           "longitude": 121.14,
           "latest_observation": {
-            "observed_at": "2026-12-27T06:00:00+08:00",
-            "observed_at_epoch": 1798322400.0,
+            "observed_at": "2026-12-27T09:00:00+08:00",
+            "observed_at_epoch": 1798333200.0,
             "weather_elements": {
               "TideHeight": "None",
               "TideLevel": "-",
-              "WaveHeight": "2.3",
-              "WaveDirection": "78.0",
-              "WaveDirectionDescription": "ENE",
+              "WaveHeight": "2.6",
+              "WaveDirection": "56.0",
+              "WaveDirectionDescription": "NE",
               "WavePeriod": "7.1",
-              "SeaTemperature": "25.9",
+              "SeaTemperature": "25.7",
               "Temperature": "None",
-              "StationPressure": "1025.7",
+              "StationPressure": "1026.7",
               "PrimaryAnemometer": {
                 "WindSpeed": "7.1",
                 "WindScale": "4",
-                "WindDirection": "342.0",
+                "WindDirection": "344.0",
                 "WindDirectionDescription": "NNW",
                 "MaximumWindSpeed": "9.9",
                 "MaximumWindScale": "5"
@@ -857,10 +857,10 @@
                 "Layer": [
                   {
                     "LayerNumber": "1",
-                    "CurrentDirection": "42",
-                    "CurrentDirectionDescription": "NE",
-                    "CurrentSpeed": "0.57",
-                    "CurrentSpeedInKnots": "1.11"
+                    "CurrentDirection": "165",
+                    "CurrentDirectionDescription": "SSE",
+                    "CurrentSpeed": "0.19",
+                    "CurrentSpeedInKnots": "0.37"
                   }
                 ]
               }
@@ -868,26 +868,26 @@
             "flattened": {
               "TideHeight": null,
               "TideLevel": null,
-              "WaveHeight": "2.3",
-              "WaveDirection": "78.0",
-              "WaveDirectionDescription": "ENE",
+              "WaveHeight": "2.6",
+              "WaveDirection": "56.0",
+              "WaveDirectionDescription": "NE",
               "WavePeriod": "7.1",
-              "SeaTemperature": "25.9",
+              "SeaTemperature": "25.7",
               "Temperature": null,
-              "StationPressure": "1025.7",
+              "StationPressure": "1026.7",
               "PrimaryAnemometer.WindSpeed": "7.1",
               "PrimaryAnemometer.WindScale": "4",
-              "PrimaryAnemometer.WindDirection": "342.0",
+              "PrimaryAnemometer.WindDirection": "344.0",
               "PrimaryAnemometer.WindDirectionDescription": "NNW",
               "PrimaryAnemometer.MaximumWindSpeed": "9.9",
               "PrimaryAnemometer.MaximumWindScale": "5",
               "SeaCurrents.Layer": [
                 {
                   "LayerNumber": "1",
-                  "CurrentDirection": "42",
-                  "CurrentDirectionDescription": "NE",
-                  "CurrentSpeed": "0.57",
-                  "CurrentSpeedInKnots": "1.11"
+                  "CurrentDirection": "165",
+                  "CurrentDirectionDescription": "SSE",
+                  "CurrentSpeed": "0.19",
+                  "CurrentSpeedInKnots": "0.37"
                 }
               ]
             }
@@ -895,7 +895,7 @@
           "observations_48h": 49,
           "observations_30d": 721,
           "history_30d_latest_at": "2026-12-26T23:00:00+08:00",
-          "latest_age_minutes": 34.4,
+          "latest_age_minutes": 54.5,
           "status": "fresh"
         }
       ]
